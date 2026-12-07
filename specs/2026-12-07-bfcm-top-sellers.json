@@ -1,0 +1,10 @@
+{
+  "kicker": "WHAT'S SELLING - WEEK OF DEC 7",
+  "slides": [
+    {"type": "hook", "title": "The products that won TikTok Shop's Black Friday", "sub": "Real sales numbers. Number 1 might surprise you.", "secs": 3},
+    {"type": "item", "rank": "3", "title": "medicube Smooth & Clear Body Care Set", "stat": "#1 seller the week after Black Friday", "sub": "K-beauty keeps dominating TikTok Shop", "secs": 3.5},
+    {"type": "item", "rank": "2", "title": "Comfrt Dreamer Blanket", "stat": "34,000+ sold in 4 days", "sub": "About $1.6M at roughly $46 each", "secs": 3.5},
+    {"type": "item", "rank": "1", "title": "Nex Playground active-play console", "stat": "$4.5M in 4 days", "sub": "89% of sales came from LIVE streams, not videos", "secs": 4},
+    {"type": "cta", "title": "Follow for what's selling every week", "sub": "Sources: FastMoss, Deviantly (US, Nov 27 - Dec 5)", "secs": 3}
+  ]
+}
