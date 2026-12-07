@@ -407,7 +407,6 @@ def main():
         img = draw_background(base, blobs, T)
         draw_scene(img, s["visual"], t, s["_dur"])
         draw_caption(img, s["say"], t, s["_speech"])
-        ImageDraw.Draw(img).text((40, 1840), "AI-generated", font=F(REG, 26), fill=(150, 150, 170))
         ff.stdin.write(img.tobytes())
     ff.stdin.close()
     if ff.wait() != 0:
