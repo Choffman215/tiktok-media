@@ -1,0 +1,18 @@
+{
+  "voice": "af_heart",
+  "speed": 1.08,
+  "scenes": [
+    {"say": "Here's what actually sold on TikTok Shop over Black Friday. And number one is not what you'd expect.",
+     "visual": {"kind": "hook", "big": "WHAT ACTUALLY SOLD ON BLACK FRIDAY", "small": "real TikTok Shop numbers"}},
+    {"say": "First, a blanket. Comfrt's Dreamer Blanket sold over thirty four thousand units in just four days.",
+     "visual": {"kind": "stat", "icon": "blanket", "name": "Comfrt Dreamer Blanket", "value": 34076, "suffix": "", "unit": "sold in 4 days"}},
+    {"say": "Then Korean skincare. A medicube body care set was the top seller the week after Black Friday.",
+     "visual": {"kind": "badge", "icon": "bottle", "name": "medicube Body Care Set", "badge": "#1 THAT WEEK", "unit": "K-beauty keeps winning"}},
+    {"say": "But the biggest seller was a game console. Nex Playground made four and a half million dollars in four days.",
+     "visual": {"kind": "stat", "icon": "controller", "name": "Nex Playground", "value": 4530000, "prefix": "$", "unit": "in 4 days"}},
+    {"say": "And here's the crazy part. Eighty nine percent of those sales came from live streams, not regular videos.",
+     "visual": {"kind": "split", "title": "Where the sales came from", "left": "LIVE", "left_pct": 89, "right": "VIDEOS"}},
+    {"say": "Follow for what's selling on TikTok Shop every week.",
+     "visual": {"kind": "cta", "big": "FOLLOW", "small": "for what's selling every week", "source": "Sources: FastMoss, Deviantly. US, Nov 27 - Dec 5, 2026"}}
+  ]
+}
