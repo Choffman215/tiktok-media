@@ -1,0 +1,63 @@
+{
+  "voice": "af_heart",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "say": "Almost half of what sold on TikTok Shop over Cyber week cost under twenty five bucks.",
+      "visual": {
+        "kind": "hook",
+        "big": "THE UNDER $25 STUFF EVERYONE BOUGHT",
+        "small": "Cyber week, real numbers"
+      }
+    },
+    {
+      "say": "About forty three percent of top seller units were under twenty five dollars.",
+      "visual": {
+        "kind": "split",
+        "title": "Share of units sold",
+        "left": "UNDER $25",
+        "left_pct": 43,
+        "right": "$25+"
+      }
+    },
+    {
+      "say": "Number one? A fifteen dollar medicube serum. Almost sixty thousand sold in a week.",
+      "visual": {
+        "kind": "stat",
+        "icon": "bottle",
+        "name": "medicube NAD+ Serum",
+        "value": 59743,
+        "unit": "sold in 7 days, $14.90"
+      }
+    },
+    {
+      "say": "Then a seventeen dollar jelly bra from OEAK. Over forty one thousand sold.",
+      "visual": {
+        "kind": "stat",
+        "icon": "shirt",
+        "name": "OEAK Jelly Bra",
+        "value": 41703,
+        "unit": "sold in 7 days, from $17"
+      }
+    },
+    {
+      "say": "And the cheapest? A dollar fifty loaded tea. Twenty nine thousand sold.",
+      "visual": {
+        "kind": "stat",
+        "icon": "gift",
+        "name": "Loaded Tea",
+        "value": 29098,
+        "unit": "sold at just $1.50"
+      }
+    },
+    {
+      "say": "Follow for what's selling every week.",
+      "visual": {
+        "kind": "cta",
+        "big": "FOLLOW",
+        "small": "for what's selling every week",
+        "source": "Source: FastMoss, US, 7 days ending Dec 1, 2026"
+      }
+    }
+  ]
+}

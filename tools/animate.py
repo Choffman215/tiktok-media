@@ -306,9 +306,12 @@ def draw_caption(img, say, t, speech_dur):
     idx = max(i for i in range(len(words)) if times[i] <= max(t, 0)) if t >= 0 else 0
     c0 = (idx // 3) * 3
     chunk = words[c0:c0 + 3]
-    f = F(BOLD, 74)
     d = ImageDraw.Draw(img)
     full = " ".join(chunk).upper()
+    size = 74
+    while size > 44 and d.textlength(full, font=F(BOLD, size)) > W - 100:
+        size -= 2
+    f = F(BOLD, size)
     x = (W - d.textlength(full, font=f)) / 2
     y = 1400
     for j, w in enumerate(chunk):

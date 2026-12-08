@@ -1,0 +1,65 @@
+{
+  "voice": "af_heart",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "say": "The biggest toy week on TikTok Shop is happening right now. And the hottest toy? A squishy.",
+      "visual": {
+        "kind": "hook",
+        "big": "THE BIGGEST TOY WEEK IS NOW",
+        "small": "and squishies are winning"
+      }
+    },
+    {
+      "say": "Last year this week was the peak. One point six million toys sold in seven days.",
+      "visual": {
+        "kind": "stat",
+        "icon": "gift",
+        "name": "Peak toy week, Dec 2025",
+        "value": 1611664,
+        "unit": "toys sold in one week"
+      }
+    },
+    {
+      "say": "This year squishy and novelty toys are up a hundred fifty five percent.",
+      "visual": {
+        "kind": "stat",
+        "icon": "box",
+        "name": "Squishy & novelty toys",
+        "value": 155,
+        "prefix": "+",
+        "suffix": "%",
+        "unit": "vs. October 2025"
+      }
+    },
+    {
+      "say": "The top toy in early November? A thirteen dollar squishy advent calendar. Thirty thousand sold in a week.",
+      "visual": {
+        "kind": "stat",
+        "icon": "gift",
+        "name": "Squishy Advent Calendar",
+        "value": 30355,
+        "unit": "sold in 1 week, $13"
+      }
+    },
+    {
+      "say": "But big toys sell on LIVE. One kids wiggle car made ninety seven percent of its sales on live.",
+      "visual": {
+        "kind": "split",
+        "title": "Akeleo Wiggle Car sales",
+        "left": "LIVE",
+        "left_pct": 97,
+        "right": "VIDEOS"
+      }
+    },
+    {
+      "say": "Follow for what's selling every week.",
+      "visual": {
+        "kind": "cta",
+        "big": "FOLLOW",
+        "small": "for what's selling every week",
+        "source": "Source: FastMoss, US. Oct-Nov 2026 vs Dec 2025"
+      }
+    }
+  ]
+}
