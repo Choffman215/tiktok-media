@@ -1,2 +1,2 @@
 # tiktok-media
-Public media host for @whatssellingweekly. Videos in `videos/` are picked up by Buffer. `tools/make_video.py` builds them from JSON specs in `specs/`.
+Media host for a TikTok Shop trends page. Videos in `videos/` are built by `tools/animate.py` from JSON specs in `specs/`.
