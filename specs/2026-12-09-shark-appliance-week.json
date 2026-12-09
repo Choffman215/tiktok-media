@@ -1,0 +1,63 @@
+{
+  "voice": "af_heart",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "say": "This brand opened its TikTok shop in July. By Black Friday, it beat almost everyone.",
+      "visual": {
+        "kind": "hook",
+        "big": "JOINED IN JULY. TOP 4 BY BLACK FRIDAY.",
+        "small": "real TikTok Shop numbers"
+      }
+    },
+    {
+      "say": "Shark Beauty. Fourth biggest shop in the US on Black Friday.",
+      "visual": {
+        "kind": "badge",
+        "icon": "bag",
+        "name": "Shark Beauty",
+        "badge": "#4 US SHOP"
+      }
+    },
+    {
+      "say": "About two point seven million dollars in sales. In one day.",
+      "visual": {
+        "kind": "stat",
+        "icon": "bag",
+        "name": "Shark Beauty",
+        "value": 2700000,
+        "prefix": "$",
+        "unit": "in sales on Black Friday"
+      }
+    },
+    {
+      "say": "Appliances had the biggest jump of any big category. Sixteen point three million, nearly five times a normal day.",
+      "visual": {
+        "kind": "stat",
+        "icon": "home",
+        "name": "Household appliances",
+        "value": 16300000,
+        "prefix": "$",
+        "unit": "Black Friday, ~5x a normal day"
+      }
+    },
+    {
+      "say": "Shark Home, Ninja and Roborock all made the top ten shops. People really will buy a vacuum off a video.",
+      "visual": {
+        "kind": "badge",
+        "icon": "home",
+        "name": "Shark Home, Ninja, Roborock",
+        "badge": "ALL TOP 10 SHOPS"
+      }
+    },
+    {
+      "say": "Follow for what's selling every week.",
+      "visual": {
+        "kind": "cta",
+        "big": "FOLLOW",
+        "small": "for what's selling every week",
+        "source": "Source: Modern Retail (Charm data), US, Black Friday 2026"
+      }
+    }
+  ]
+}

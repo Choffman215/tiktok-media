@@ -1,0 +1,69 @@
+{
+  "voice": "af_heart",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "say": "TikTok Shop's biggest sale of the year? It wasn't won by videos.",
+      "visual": {
+        "kind": "hook",
+        "big": "THE BIGGEST SALE WASN'T WON BY VIDEOS",
+        "small": "how it actually sold"
+      }
+    },
+    {
+      "say": "TikTok says livestream sales jumped more than two hundred fifty five percent from last year.",
+      "visual": {
+        "kind": "stat",
+        "icon": "live",
+        "name": "LIVE shopping sales",
+        "value": 255,
+        "prefix": "+",
+        "suffix": "%",
+        "unit": "vs last year"
+      }
+    },
+    {
+      "say": "Sellers went live for over one and a half million hours.",
+      "visual": {
+        "kind": "stat",
+        "icon": "live",
+        "name": "Hours of LIVE",
+        "value": 1500000,
+        "suffix": "+",
+        "unit": "during the holiday sale"
+      }
+    },
+    {
+      "say": "Over two and a half million creators earned commission, driving over a billion dollars in sales.",
+      "visual": {
+        "kind": "stat",
+        "icon": "phone",
+        "name": "Creators paid commission",
+        "value": 2500000,
+        "suffix": "+",
+        "unit": "drove $1B+ in sales"
+      }
+    },
+    {
+      "say": "Small brands win too. Studs was up over a thousand percent, and a third of its sales came from creators it sent free samples.",
+      "visual": {
+        "kind": "stat",
+        "icon": "gift",
+        "name": "Studs",
+        "value": 1018,
+        "prefix": "+",
+        "suffix": "%",
+        "unit": "Nov 13-30, 35% via free samples"
+      }
+    },
+    {
+      "say": "Follow for what's selling every week.",
+      "visual": {
+        "kind": "cta",
+        "big": "FOLLOW",
+        "small": "for what's selling every week",
+        "source": "Sources: TikTok via PPC Land & eMarketer; Modern Retail. US, Nov 2026"
+      }
+    }
+  ]
+}
