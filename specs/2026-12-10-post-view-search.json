@@ -7,30 +7,30 @@
     {
       "visual": {
         "kind": "hook",
-        "big": "Notice new searches under shop videos?",
+        "big": "Shop videos can now carry 20 product links.",
         "accent_words": [
-          "searches"
+          "20"
         ],
-        "small": "Here's what changed this month",
-        "icon": "search"
+        "small": "plus 5 search terms. Here's how.",
+        "icon": "link"
       }
     },
     {
       "visual": {
         "kind": "card",
-        "icon": "search",
+        "icon": "link",
         "name": "Post-view Search",
-        "stat": "Up to 5 search terms",
-        "detail": "chosen by the seller, shown as suggested searches under the video"
+        "stat": "Up to 20 product links",
+        "detail": "sellers can add them to videos featuring their products, including creator videos"
       }
     },
     {
-      "say": "Sellers can also attach product links, even to creators' videos of their products",
+      "say": "Chosen by the seller, shown as suggested searches under the video",
       "visual": {
         "kind": "number",
-        "label": "Product links per video",
-        "value": 20,
-        "icon": "link"
+        "label": "Search terms per video",
+        "value": 5,
+        "icon": "search"
       }
     },
     {
