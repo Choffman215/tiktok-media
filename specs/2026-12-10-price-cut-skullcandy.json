@@ -1,0 +1,10 @@
+{
+  "mode": "text",
+  "kicker": "TIKTOK SHOP SALES DATA",
+  "scenes": [
+    {"say": "", "dur": 1.9, "visual": {"kind": "hook", "big": "WHAT HALF PRICE DID TO SALES", "small": "real TikTok Shop numbers", "icon": "phone"}},
+    {"say": "At about $179, it sold around 14 a day", "visual": {"kind": "stat", "icon": "phone", "name": "Skullcandy Crusher Evo", "value": 14, "unit": "sold per day at ~$179"}},
+    {"say": "On Nov 17 the price dropped to about $90", "visual": {"kind": "stat", "icon": "phone", "name": "Skullcandy Crusher Evo", "value": 1075, "unit": "sold per day after the drop", "tease": 1.2, "tease_hint": "guess the new number"}},
+    {"say": "", "dur": 1.8, "visual": {"kind": "cta", "big": "FOLLOW", "small": "for what's selling every week", "source": "Source: FastMoss, TikTok Shop US, Nov 2026"}}
+  ]
+}
