@@ -1,0 +1,63 @@
+{
+  "voice": "af_heart",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "say": "Forty five sales in two weeks. Then two thousand in one day.",
+      "visual": {
+        "kind": "hook",
+        "big": "45 SALES TO 2,000 IN ONE DAY",
+        "small": "here's how it happened"
+      }
+    },
+    {
+      "say": "The EcoFlow Delta 3 power station sold over two thousand on November twenty eighth.",
+      "visual": {
+        "kind": "stat",
+        "icon": "box",
+        "name": "EcoFlow DELTA 3",
+        "value": 2009,
+        "unit": "sold on Nov 28 alone"
+      }
+    },
+    {
+      "say": "The trick? Going live. Eighty four percent of its Black Friday sales came from LIVE.",
+      "visual": {
+        "kind": "split",
+        "title": "EcoFlow DELTA 3 sales",
+        "left": "LIVE",
+        "left_pct": 84,
+        "right": "OTHER"
+      }
+    },
+    {
+      "say": "Skullcandy Crusher Evo headphones dropped to about ninety bucks. Daily sales jumped from fourteen to over a thousand.",
+      "visual": {
+        "kind": "stat",
+        "icon": "phone",
+        "name": "Skullcandy Crusher Evo",
+        "value": 1075,
+        "unit": "a day, after price fell to ~$90"
+      }
+    },
+    {
+      "say": "And a hundred eighty dollar Insignia TV sold twenty six hundred on Cyber Monday.",
+      "visual": {
+        "kind": "stat",
+        "icon": "home",
+        "name": "Insignia 50\" Fire TV",
+        "value": 2600,
+        "unit": "sold Nov 30 at $179.99"
+      }
+    },
+    {
+      "say": "Follow for what's selling every week.",
+      "visual": {
+        "kind": "cta",
+        "big": "FOLLOW",
+        "small": "for what's selling every week",
+        "source": "Source: FastMoss, TikTok Shop US, Nov 13-30, 2026"
+      }
+    }
+  ]
+}

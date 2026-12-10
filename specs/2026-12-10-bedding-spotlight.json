@@ -1,0 +1,66 @@
+{
+  "voice": "af_heart",
+  "speed": 1.08,
+  "scenes": [
+    {
+      "say": "The sleeper hit of Black Friday on TikTok Shop? Literally, bedding.",
+      "visual": {
+        "kind": "hook",
+        "big": "THE SLEEPER HIT OF BLACK FRIDAY",
+        "small": "bedding, real numbers"
+      }
+    },
+    {
+      "say": "Bedding sales jumped about fifty percent in Black Friday week versus two weeks earlier.",
+      "visual": {
+        "kind": "stat",
+        "icon": "blanket",
+        "name": "Bedding & textiles units",
+        "value": 50,
+        "prefix": "+",
+        "suffix": "%",
+        "unit": "Nov 23-29 vs Nov 9-15"
+      }
+    },
+    {
+      "say": "A thirty four dollar bamboo mattress topper from Bedlore sold almost forty thousand in four days.",
+      "visual": {
+        "kind": "stat",
+        "icon": "home",
+        "name": "Bedlore Mattress Topper",
+        "value": 39717,
+        "unit": "sold Nov 27-30, ~$34 each"
+      }
+    },
+    {
+      "say": "And only ten percent of that came from LIVE. The rest came from videos and the product page.",
+      "visual": {
+        "kind": "split",
+        "title": "Bedlore sales",
+        "left": "LIVE",
+        "left_pct": 10,
+        "right": "VIDEO + PAGE"
+      }
+    },
+    {
+      "say": "Mellow Sleep's trick? The bundle. Comforter plus two pillows out-earned the comforter alone.",
+      "visual": {
+        "kind": "stat",
+        "icon": "blanket",
+        "name": "Mellow Sleep Bundle",
+        "value": 1115465,
+        "prefix": "$",
+        "unit": "comforter + 2 pillows, ~$162"
+      }
+    },
+    {
+      "say": "Follow for what's selling every week.",
+      "visual": {
+        "kind": "cta",
+        "big": "FOLLOW",
+        "small": "for what's selling every week",
+        "source": "Source: FastMoss, TikTok Shop US, Nov 9-30, 2026"
+      }
+    }
+  ]
+}
