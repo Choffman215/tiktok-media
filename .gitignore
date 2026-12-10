@@ -1,2 +1,3 @@
 *.timeline.json
 *.check.png
+__pycache__/
