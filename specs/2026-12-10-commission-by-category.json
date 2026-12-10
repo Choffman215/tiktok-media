@@ -1,0 +1,91 @@
+{
+  "theme": "light",
+  "accent": "green",
+  "eyebrow": "TIKTOK SHOP",
+  "bpm": 100,
+  "scenes": [
+    {
+      "visual": {
+        "kind": "hook",
+        "big": "Which products pay creators the most?",
+        "accent_words": [
+          "most?"
+        ],
+        "small": "TikTok Shop commission, by category",
+        "icon": "dollar"
+      }
+    },
+    {
+      "visual": {
+        "kind": "bars",
+        "title": "Typical commission",
+        "highlight": 0,
+        "rows": [
+          {
+            "label": "Beauty",
+            "value": 25,
+            "text": "18-25%"
+          },
+          {
+            "label": "Health",
+            "value": 25,
+            "text": "15-25%"
+          },
+          {
+            "label": "Fashion",
+            "value": 20,
+            "text": "12-20%"
+          },
+          {
+            "label": "Home",
+            "value": 16,
+            "text": "10-16%"
+          },
+          {
+            "label": "Electronics",
+            "value": 12,
+            "text": "5-12%"
+          }
+        ]
+      }
+    },
+    {
+      "visual": {
+        "kind": "vs",
+        "title": "Creator's cut",
+        "reveal": 1.4,
+        "winner": 0,
+        "note": "per $100 sale, at the top of each range",
+        "sides": [
+          {
+            "icon": "lipstick",
+            "name": "Beauty",
+            "price": "18-25%",
+            "result": "up to $25"
+          },
+          {
+            "icon": "headphones",
+            "name": "Electronics",
+            "price": "5-12%",
+            "result": "up to $12"
+          }
+        ]
+      }
+    },
+    {
+      "visual": {
+        "kind": "ring",
+        "pct": 13,
+        "label": "average commission on US TikTok Shop"
+      }
+    },
+    {
+      "visual": {
+        "kind": "cta",
+        "big": "Follow",
+        "small": "for what's selling on TikTok Shop",
+        "source": "Sources: DAMI 2026 US base rates and Hamster Garage, via Virlo (Oct 2026). Sellers set their own rates."
+      }
+    }
+  ]
+}

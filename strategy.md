@@ -1,18 +1,40 @@
-# Growth strategy (v2, from 2026-12-10)
+# Growth strategy (v3, from 2026-12-10)
+
+## Goals
+1. 1,000 followers -> owner applies as a TikTok Shop affiliate (18+, US, identity check; owner does this himself).
+2. Then $200+/month from affiliate commission. Math: US average commission is about 13%; at ~$30 products
+   that's ~$4 per sale, so ~50 sales/month (~2/day). Beauty/health pay 15-25%, electronics 5-12%: favour
+   higher-commission categories when we start linking products.
+3. Self-sustaining: no paid tools, no owner time. If a paid upgrade would clearly help, propose it in the Sunday report
+   with cost and expected benefit (e.g. Buffer paid plan for more queue slots, a FastMoss/Kalodata plan for fresher data).
+
+## Affiliate phase notes (after 1,000)
+- Under 5,000 followers TikTok runs a pilot: max 3 shoppable videos a day, 3 shoppable LIVEs a week, products only from
+  shops with 95%+ performance score; full access at 5,000 followers + 30 days.
+- Product links (yellow basket) are added in the TikTok app; Buffer cannot attach them. Plan: Buffer "notification"
+  posts for shoppable videos so the owner taps once to add the link, or the owner pins products in Showcase.
+- Free samples need sales in the last 120 days, so the first sales come from products we feature without samples.
 
 ## Why v1 failed
-- Avg watch time 1.7-2.7s on ~28s videos; views 0-104. Frame 0 was a blank background and the hook took ~1s to build, so people swiped before seeing anything.
-- Long (28-34s), several products per video, generic look.
+- Avg watch time 1.7-2.7s on ~28s videos; frame 0 was a blank background; long multi-product videos; neon "cheap" look.
 
-## House style v2 (tools/animate.py "mode": "text")
-- No voice (no AI audio) -> on-screen text + music. Do NOT set the TikTok AI-generated flag; nothing in the video is AI-generated media. Never put "AI" text on screen.
-- Frame 0 = the hook, fully visible (it is also the thumbnail). Top progress bar + kicker pill.
-- 8-14 seconds, ONE product or ONE idea per video, 3-5 scenes. CTA scene ~1.8s.
-- Hooks about the viewer or a puzzle, not about the page: "GUESS HOW MANY SOLD IN ONE DAY", "WHICH SOLD MORE?", "THE #1 SELLER ISN'T WHAT YOU THINK", "YOUR FEED IS SELLING YOU THIS".
-- Formats to rotate: guess-the-number (stat + tease), which-sold-more (vs), price trick reveal, under-$25 single find, LIVE vs video split, daily series "Day N: TikTok Shop's #1 seller".
-- Ask for a comment in the caption (a guess or a pick). Vary caption wording and hashtags every post; use search words (tiktok shop best sellers, what's selling on tiktok shop).
-- 3 posts/day (12:17, 4:47, 8:23 PM ET); stay under Buffer's 10 scheduled posts.
-- Clean content only: nothing explicit or suggestive, no health/weight-loss/income claims.
+## House style v3: tools/studio.py (Apple-like)
+- Inter type, lots of space, one accent colour per video, line icons, soft cards, thin progress line, no neon/outlines.
+- No voice and no AI-generated media; TikTok AI flag OFF; never "AI" on screen. Clean content only.
+- Frame 0 = hook, fully visible (thumbnail). 10-16 s, one idea per video, 4-5 scenes, CTA last.
+- VARIETY (owner request): never reuse the same theme+accent on consecutive posts; no two posts in a day share a
+  layout sequence; rotate scene kinds (number, card, vs, bars, ring, list, timeline, statement). Rotate topics:
+  product data (what's selling, who sells it), how it sold (LIVE vs video, price trick), how TikTok Shop works
+  (rules, commissions, fees), platform news, under-$25 single find, guess-the-number, which-sold-more.
+- Do NOT use Black Friday / Cyber Monday data or framing (owner request). Prefer data from the last 7-14 days; if only
+  older data exists, use the evergreen "how TikTok Shop works" or platform-news angles instead.
+- Hooks are about the viewer or a puzzle, never about the page.
+
+## Quality check (every video, before commit)
+1. Preview frame 0 and the busiest scene at full size; look at them.
+2. Render, then run tools/check_video.py spec video. Fix every FAIL and re-render.
+3. Open the contact sheet: on every frame the words, numbers, icon and product must describe the same thing. If a
+   voice is ever used, what is said must match what is on screen. Check each claim is exactly what the source says.
 
 ## Experiment log
-Each log.md line records format + hook. Every run: pull last 7 days of Buffer metrics (views, avg watch time), keep the formats/hooks in the top half, drop the bottom.
+- 2026-12-10: v1 (neon, 28s, voice) avg watch 1.7-2.7s. Switched to studio v3. Compare from here.

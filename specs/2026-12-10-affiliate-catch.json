@@ -1,0 +1,72 @@
+{
+  "theme": "dark",
+  "accent": "blue",
+  "eyebrow": "TIKTOK SHOP",
+  "bpm": 92,
+  "scenes": [
+    {
+      "visual": {
+        "kind": "hook",
+        "big": "1,000 followers to sell. But there's a catch.",
+        "accent_words": [
+          "catch."
+        ],
+        "small": "How the affiliate pilot works"
+      }
+    },
+    {
+      "say": "The minimum to apply as a TikTok Shop affiliate in the US",
+      "visual": {
+        "kind": "number",
+        "label": "Followers needed",
+        "value": 1000,
+        "icon": "users"
+      }
+    },
+    {
+      "visual": {
+        "kind": "list",
+        "title": "Under 5,000 followers",
+        "items": [
+          {
+            "icon": "video",
+            "text": "Up to 3 shoppable videos a day"
+          },
+          {
+            "icon": "live",
+            "text": "Up to 3 shoppable LIVEs a week"
+          },
+          {
+            "icon": "check",
+            "text": "Only shops with a 95%+ performance score"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Full access comes at 5,000 followers and 30 days in the pilot",
+      "visual": {
+        "kind": "timeline",
+        "title": "Leaving the pilot",
+        "before": {
+          "label": "Apply",
+          "value": "1K",
+          "sub": "followers"
+        },
+        "after": {
+          "label": "Full access",
+          "value": "5K",
+          "sub": "+ 30 days"
+        }
+      }
+    },
+    {
+      "visual": {
+        "kind": "cta",
+        "big": "Follow",
+        "small": "for how TikTok Shop really works",
+        "source": "Sources: Creators Agency (Jul 2026), Virlo (Oct 2026). US rules; check TikTok Shop Academy."
+      }
+    }
+  ]
+}

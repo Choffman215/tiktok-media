@@ -1,0 +1,57 @@
+{
+  "theme": "mist",
+  "accent": "purple",
+  "eyebrow": "NEW ON TIKTOK SHOP",
+  "bpm": 104,
+  "scenes": [
+    {
+      "visual": {
+        "kind": "hook",
+        "big": "Notice new searches under shop videos?",
+        "accent_words": [
+          "searches"
+        ],
+        "small": "Here's what changed this month",
+        "icon": "search"
+      }
+    },
+    {
+      "visual": {
+        "kind": "card",
+        "icon": "search",
+        "name": "Post-view Search",
+        "stat": "Up to 5 search terms",
+        "detail": "chosen by the seller, shown as suggested searches under the video"
+      }
+    },
+    {
+      "say": "Sellers can also attach product links, even to creators' videos of their products",
+      "visual": {
+        "kind": "number",
+        "label": "Product links per video",
+        "value": 20,
+        "icon": "link"
+      }
+    },
+    {
+      "visual": {
+        "kind": "statement",
+        "text": "Search terms and product links, right under the video.",
+        "accent_words": [
+          "under",
+          "the",
+          "video."
+        ],
+        "small": "Managed in Seller Center, US sellers"
+      }
+    },
+    {
+      "visual": {
+        "kind": "cta",
+        "big": "Follow",
+        "small": "for TikTok Shop updates",
+        "source": "Source: Stack Influence, December 2026 eCommerce news (week of Dec 1)"
+      }
+    }
+  ]
+}

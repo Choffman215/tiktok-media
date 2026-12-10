@@ -31,7 +31,10 @@ Spec:
     {"say": "...", "visual": {"kind": "cta", "big": "FOLLOW", "small": "for what's selling every week", "source": "Sources: ..."}}
   ]
 }
-Icons: blanket, bottle, controller, bag, phone, gift, lipstick, box, paw, home, shirt, live.
+Icons: blanket, bottle, controller, bag, phone, gift, lipstick, box, paw, home, shirt, live,
+       headphones, battery (power station), tv, bed (mattress/topper/bedding).
+Pick the icon that matches the product; tools/check_video.py fails a video when they don't match.
+Rendering also writes OUT.timeline.json (scene start/end times) for check_video.py.
 Money values: set "prefix": "$" and use "value": 4500000 (formatted as $4.5M).
 """
 import argparse, json, math, os, re, subprocess, sys, tempfile
@@ -168,6 +171,24 @@ def icon(name, size=420):
         d.polygon([(32 * u, 16 * u), (68 * u, 16 * u), (90 * u, 34 * u), (78 * u, 46 * u), (70 * u, 40 * u),
                    (70 * u, 86 * u), (30 * u, 86 * u), (30 * u, 40 * u), (22 * u, 46 * u), (10 * u, 34 * u)], fill=CYAN)
         d.pieslice([40 * u, 8 * u, 60 * u, 26 * u], 0, 180, fill=(20, 20, 40))
+    elif name == "headphones":
+        d.arc([20 * u, 14 * u, 80 * u, 74 * u], 180, 360, fill=(230, 230, 245), width=int(7 * u))
+        R(14, 44, 32, 80, 8, fill=PINK); R(68, 44, 86, 80, 8, fill=PINK)
+        R(18, 50, 28, 74, 4, fill=(255, 140, 170)); R(72, 50, 82, 74, 4, fill=(255, 140, 170))
+    elif name == "battery":  # portable power station
+        R(16, 28, 84, 84, 8, fill=(70, 80, 110), outline=WHITE, width=int(2 * u))
+        R(30, 18, 70, 30, 4, fill=(200, 200, 215))
+        R(24, 38, 60, 60, 3, fill=(20, 30, 40)); R(27, 41, 27 + 26, 57, 2, fill=(120, 255, 140))
+        E(66, 40, 78, 52, fill=YELLOW); E(66, 62, 78, 74, fill=CYAN); R(24, 66, 60, 74, 2, fill=(200, 200, 215))
+    elif name == "tv":
+        R(10, 18, 90, 70, 5, fill=(40, 40, 60), outline=WHITE, width=int(2 * u))
+        R(15, 23, 85, 65, 2, fill=CYAN)
+        d.polygon([(40 * u, 70 * u), (60 * u, 70 * u), (66 * u, 84 * u), (34 * u, 84 * u)], fill=(200, 200, 215))
+    elif name == "bed":  # mattress / topper / bedding
+        R(12, 50, 88, 72, 6, fill=(240, 240, 250))
+        R(12, 44, 88, 54, 5, fill=(150, 220, 200))
+        R(16, 34, 40, 46, 6, fill=(255, 205, 220))
+        R(10, 70, 16, 86, 2, fill=(200, 200, 215)); R(84, 70, 90, 86, 2, fill=(200, 200, 215))
     else:  # live
         R(16, 34, 84, 66, 16, fill=(255, 40, 70))
         E(24, 44, 36, 56, fill=WHITE)
@@ -529,6 +550,8 @@ def main():
     if ff.wait() != 0:
         sys.exit("ffmpeg failed")
     os.replace(vid_tmp, a.out)
+    json.dump({"total": total, "scenes": [{"start": st, "dur": sc["_dur"]} for st, sc in zip(starts, scenes)]},
+              open(a.out + ".timeline.json", "w"))
     print(a.out, f"{total:.1f}s")
 
 
