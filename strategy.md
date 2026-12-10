@@ -29,6 +29,9 @@
 - Do NOT use Black Friday / Cyber Monday data or framing (owner request). Prefer data from the last 7-14 days; if only
   older data exists, use the evergreen "how TikTok Shop works" or platform-news angles instead.
 - Hooks are about the viewer or a puzzle, never about the page.
+- IDEAS: ideas.md is the idea bank (8 pillars, ~40 ideas). Don't depend on product data reports: each day = 3 different
+  pillars + 3 different hook formulas; product-data videos only when a fresh report (<=14 days) exists. Re-verify every
+  fact against its source before use, mark used ideas, add 3+ new ideas every Sunday.
 
 ## Quality check (every video, before commit)
 1. Preview frame 0 and the busiest scene at full size; look at them.
