@@ -1,0 +1,48 @@
+{
+  "mode": "text",
+  "kicker": "TIKTOK SHOP SALES DATA",
+  "scenes": [
+    {
+      "say": "",
+      "dur": 1.9,
+      "visual": {
+        "kind": "hook",
+        "big": "GUESS HOW MANY SOLD IN ONE DAY",
+        "small": "TikTok Shop, Black Friday",
+        "icon": "box"
+      }
+    },
+    {
+      "say": "Only 45 sold in the 2 weeks before Black Friday",
+      "visual": {
+        "kind": "stat",
+        "icon": "box",
+        "name": "EcoFlow DELTA 3",
+        "value": 2009,
+        "unit": "sold on Nov 28 alone",
+        "tease": 1.6,
+        "tease_hint": "comment your guess"
+      }
+    },
+    {
+      "say": "84% of its Black Friday sales came from LIVE",
+      "visual": {
+        "kind": "split",
+        "title": "How it sold",
+        "left": "LIVE",
+        "left_pct": 84,
+        "right": "OTHER"
+      }
+    },
+    {
+      "say": "",
+      "dur": 1.8,
+      "visual": {
+        "kind": "cta",
+        "big": "FOLLOW",
+        "small": "for what's selling every week",
+        "source": "Source: FastMoss, TikTok Shop US, Nov 13-30, 2026"
+      }
+    }
+  ]
+}

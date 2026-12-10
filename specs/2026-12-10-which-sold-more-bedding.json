@@ -1,0 +1,12 @@
+{
+  "mode": "text",
+  "kicker": "TIKTOK SHOP SALES DATA",
+  "scenes": [
+    {"say": "Black Friday weekend on TikTok Shop", "visual": {"kind": "vs", "title": "WHICH SOLD MORE?", "reveal": 1.8, "winner": 0, "note": "units sold, Nov 27-30",
+      "sides": [{"icon": "home", "name": "Bedlore Mattress Topper", "price": "~$34", "result": "39,717 sold"},
+                {"icon": "blanket", "name": "Mellow Sleep Comforter", "price": "~$87", "result": "11,785 sold"}]}},
+    {"say": "Only 10% of the topper's sales came from LIVE", "visual": {"kind": "split", "title": "Bedlore topper sales", "left": "LIVE", "left_pct": 10, "right": "VIDEO + PAGE"}},
+    {"say": "But Mellow Sleep's bundle out-earned the comforter alone", "visual": {"kind": "stat", "icon": "blanket", "name": "Comforter + 2 pillows", "value": 1115465, "prefix": "$", "unit": "in 4 days, about $162 each"}},
+    {"say": "", "dur": 1.8, "visual": {"kind": "cta", "big": "FOLLOW", "small": "for what's selling every week", "source": "Source: FastMoss, TikTok Shop US, Nov 27-30, 2026"}}
+  ]
+}

@@ -1,7 +1,17 @@
 #!/usr/bin/env python3
 """Narrated, animated 1080x1920 TikTok video from a JSON spec.
 
-Usage: python3 animate.py spec.json out.mp4 [--model-dir DIR] [--preview N]
+Usage: python3 animate.py spec.json out.mp4 [--model-dir DIR] [--preview N [--preview-t SEC]]
+
+TEXT MODE (current house style): set "mode": "text". No voice, so no TTS model is needed; on-screen
+text + music. Each scene's "say" becomes the big on-screen line (numbers auto-highlighted); scene length
+is reading time unless "dur" is given. Hook and cta scenes show no line. Optional "kicker" pill at top,
+progress bar always on. The hook is fully visible on frame 0 (it is the thumbnail).
+Extra visuals:
+  stat + "tease": 1.5, "tease_hint": "comment your guess"   -> shows ??? first, then counts up
+  {"kind": "vs", "title": "WHICH SOLD MORE?", "reveal": 1.6, "winner": 0, "note": "...",
+   "sides": [{"icon": "home", "name": "...", "price": "$34", "result": "39,717 sold"}, {...}]}
+  hook may take "icon".
 
 Needs: pip install kokoro-onnx soundfile numpy pillow (with --break-system-packages)
 Model files (download once into --model-dir, default ~/tts):
@@ -228,15 +238,18 @@ def draw_scene(img, vis, t, dur):
                 lines.append(cur); cur = w
         if cur:
             lines.append(cur)
-        y = 520
+        # Hook is fully visible on frame 0 (it is the thumbnail and the first impression); it only pulses.
+        cx = W / 2
+        y = 640 - (len(lines) - 1) * 75
+        pulse = 1 + 0.025 * math.sin(t * 7)
         for i, ln in enumerate(lines):
-            p = ease_back(prog(t, 0.08 + i * 0.18, 0.35))
             col = YELLOW if i == len(lines) - 1 else WHITE
-            paste_scaled(img, text_img(ln, BOLD, 118, col, stroke=4), cx, y, 0.5 + 0.5 * p, clamp(p * 1.5))
+            paste_scaled(img, text_img(ln, BOLD, 118, col, stroke=5), cx, y, pulse)
             y += 150
         if vis.get("small"):
-            p = ease_out(prog(t, 0.2 + len(lines) * 0.18, 0.4))
-            paste_scaled(img, text_img(vis["small"], REG, 54, CYAN), cx, y + 60 + (1 - p) * 40, 1, p)
+            paste_scaled(img, text_img(vis["small"], BOLD, 58, CYAN, stroke=3), cx, y + 50)
+        if vis.get("icon"):
+            paste_scaled(img, icon(vis["icon"], 300), cx, y + 300 + math.sin(t * 4) * 12)
     elif kind in ("stat", "badge"):
         p = ease_back(prog(t, 0.05, 0.5))
         bob = math.sin(t * 3.2) * 12
@@ -244,9 +257,17 @@ def draw_scene(img, vis, t, dur):
         pn = ease_out(prog(t, 0.25, 0.4))
         paste_scaled(img, text_img(vis.get("name", ""), BOLD, 64, WHITE, stroke=2), cx, 860, 1, pn)
         if kind == "stat":
-            pc = ease_out(prog(t, 0.4, min(1.4, dur * 0.5)))
+            tease = float(vis.get("tease", 0))  # seconds to show "???" before the count-up (guessing games)
+            if t < tease:
+                q = 1 + 0.06 * math.sin(t * 10)
+                paste_scaled(img, text_img(vis.get("tease_text", "???"), BOLD, 150, PINK, stroke=5), cx, 1030, q)
+                if vis.get("tease_hint"):
+                    paste_scaled(img, text_img(vis["tease_hint"], BOLD, 50, CYAN), cx, 1160)
+                return
+            t2 = t - tease
+            pc = ease_out(prog(t2, 0.1, min(1.2, dur * 0.4)))
             val = fmt_value(vis.get("value", 0) * pc, vis.get("prefix", ""), vis.get("suffix", ""))
-            pop = 1 + 0.08 * math.sin(clamp((t - 0.4 - min(1.4, dur * 0.5)) / 0.25) * math.pi)
+            pop = 1 + 0.12 * math.sin(clamp((t2 - 0.1 - min(1.2, dur * 0.4)) / 0.25) * math.pi)
             paste_scaled(img, text_img(val, BOLD, 150, YELLOW, stroke=5), cx, 1030, pop, clamp(pc * 3))
             pu = ease_out(prog(t, 0.6, 0.4))
             paste_scaled(img, text_img(vis.get("unit", ""), REG, 54, CYAN), cx, 1160, 1, pu)
@@ -277,6 +298,34 @@ def draw_scene(img, vis, t, dur):
         pl = ease_out(prog(t, 0.6, 0.4))
         paste_scaled(img, text_img(f"{vis.get('left', '')}  vs  {vis.get('right', '')}", BOLD, 60, CYAN), cx, 1130, 1, pl)
         paste_scaled(img, icon("live", 190), cx, 1255 + math.sin(t * 5) * 6, 1 + 0.04 * math.sin(t * 8), pl)
+    elif kind == "vs":
+        # "Which sold more?" Two cards; after `reveal` seconds the winner lights up and values show.
+        reveal = float(vis.get("reveal", 1.6))
+        paste_scaled(img, text_img(vis.get("title", "WHICH SOLD MORE?"), BOLD, 80, WHITE, stroke=4), W / 2, 380)
+        d = ImageDraw.Draw(img)
+        win = vis.get("winner", 0)
+        for i, side in enumerate(vis.get("sides", [])[:2]):
+            x = W / 2 + (-255 if i == 0 else 255)
+            on = t >= reveal
+            lit = on and i == win
+            box = Image.new("RGBA", (470, 640), (0, 0, 0, 0))
+            bd = ImageDraw.Draw(box)
+            bd.rounded_rectangle([0, 0, 469, 639], 40, fill=(255, 214, 64, 60) if lit else (255, 255, 255, 22),
+                                 outline=YELLOW if lit else (255, 255, 255, 90), width=8 if lit else 3)
+            sc = 1.06 if lit else (0.94 if on else 1.0)
+            al = 0.5 if (on and not lit) else 1.0
+            paste_scaled(img, box, x, 860, sc, al)
+            paste_scaled(img, icon(side.get("icon", "box"), 220), x, 680, sc, al)
+            paste_scaled(img, text_img(side.get("name", ""), BOLD, 46, WHITE, max_w=420, stroke=2), x, 870, 1, al)
+            paste_scaled(img, text_img(side.get("price", ""), BOLD, 56, CYAN, max_w=420), x, 990, 1, al)
+            if on:
+                p = ease_back(prog(t, reveal, 0.35))
+                paste_scaled(img, text_img(side.get("result", ""), BOLD, 58, YELLOW if lit else SOFT, max_w=430, stroke=3),
+                             x, 1090, p, clamp(p * 2) * al)
+        if t < reveal:
+            paste_scaled(img, text_img("VS", BOLD, 110, PINK, stroke=5), W / 2, 860, 1 + 0.08 * math.sin(t * 9))
+        if vis.get("note") and t >= reveal:
+            paste_scaled(img, text_img(vis["note"], REG, 44, CYAN), W / 2, 1230, 1, ease_out(prog(t, reveal + 0.2, 0.3)))
     elif kind == "cta":
         p = ease_back(prog(t, 0.05, 0.45))
         pulse = 1 + 0.05 * math.sin(t * 6)
@@ -321,10 +370,52 @@ def draw_caption(img, say, t, speech_dur):
         x += d.textlength(s, font=f)
 
 
+def draw_text_line(img, text, t):
+    """Text mode: the whole on-screen line at once, numbers highlighted, quick pop-in."""
+    if not text:
+        return
+    d = ImageDraw.Draw(img)
+    size = 64
+    f = F(BOLD, size)
+    words, lines, cur = text.upper().split(), [], []
+    for w in words:
+        if d.textlength(" ".join(cur + [w]), font=f) <= W - 140:
+            cur.append(w)
+        else:
+            lines.append(cur); cur = [w]
+    if cur:
+        lines.append(cur)
+    p = ease_back(prog(t, 0.0, 0.25))
+    layer = Image.new("RGBA", (W, 90 * len(lines) + 30), (0, 0, 0, 0))
+    ld = ImageDraw.Draw(layer)
+    for i, ln in enumerate(lines):
+        s = " ".join(ln)
+        x = (W - ld.textlength(s, font=f)) / 2
+        for w in ln:
+            hot = any(ch.isdigit() for ch in w) or "$" in w or "%" in w
+            ld.text((x, 10 + i * 90), w, font=f, fill=YELLOW if hot else WHITE, stroke_width=6, stroke_fill=(0, 0, 0))
+            x += ld.textlength(w + " ", font=f)
+    paste_scaled(img, layer, W / 2, 1330 + layer.height / 2 - 45, 0.85 + 0.15 * p, clamp(p * 2))
+
+
+def draw_chrome(img, T, total, kicker):
+    """Top progress bar (people watch to the end of a bar) + small series label."""
+    d = ImageDraw.Draw(img)
+    d.rectangle([0, 0, W, 14], fill=(255, 255, 255, 40))
+    d.rectangle([0, 0, int(W * clamp(T / total)), 14], fill=PINK)
+    if kicker:
+        k = text_img(kicker, BOLD, 40, WHITE)
+        bb = k.getbbox() or (0, 0, 10, 10)
+        pill = Image.new("RGBA", (bb[2] - bb[0] + 60, 70), (0, 0, 0, 0))
+        ImageDraw.Draw(pill).rounded_rectangle([0, 0, pill.width - 1, 69], 35, fill=(255, 56, 120, 230))
+        crop = k.crop((bb[0], bb[1], bb[2], bb[3]))
+        pill.paste(crop, (30, (70 - crop.height) // 2), crop)
+        paste_scaled(img, pill, W / 2, 270)
+
+
 # ---------- audio ----------
-def synth_music(seconds, sr=24000):
+def synth_music(seconds, sr=24000, bpm=104):
     t = np.arange(int(seconds * sr)) / sr
-    bpm = 104
     beat = 60 / bpm
     out = np.zeros_like(t)
     chords = [(220.0, 277.18, 329.63), (196.0, 246.94, 293.66), (174.61, 220.0, 261.63), (196.0, 246.94, 311.13)]
@@ -354,37 +445,59 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("spec"); ap.add_argument("out")
     ap.add_argument("--model-dir", default=os.path.expanduser("~/tts"))
-    ap.add_argument("--preview", type=int, default=-1, help="write PNG of scene N midpoint and exit")
+    ap.add_argument("--preview", type=int, default=-1, help="write PNG of scene N (at 70%%) and exit")
+    ap.add_argument("--preview-t", type=float, default=-1, help="with --preview: time in seconds within the scene")
     a = ap.parse_args()
     spec = json.load(open(a.spec))
     scenes = spec["scenes"]
     tmp = tempfile.mkdtemp()
 
     import soundfile as sf
-    from kokoro_onnx import Kokoro
-    k = Kokoro(os.path.join(a.model_dir, "kokoro-v1.0.onnx"), os.path.join(a.model_dir, "voices-v1.0.bin"))
-    voice, speed = spec.get("voice", "af_heart"), spec.get("speed", 1.08)
-    clips, sr = [], 24000
-    for s in scenes:
-        audio, sr = k.create(s["say"], voice=voice, speed=speed, lang="en-us")
-        s["_speech"] = len(audio) / sr
-        s["_dur"] = s["_speech"] + float(s.get("pad", 0.35))
-        pad = np.zeros(int(s["_dur"] * sr) - len(audio))
-        clips.append(np.concatenate([audio, pad]))
-    voice_track = np.concatenate(clips)
-    total = len(voice_track) / sr
+    text_mode = spec.get("mode", "voice") == "text"
+    sr = 24000
+    if text_mode:
+        # No synthetic voice: on-screen text + music. Scene length = reading time unless "dur" is set.
+        for s in scenes:
+            nw = len(s.get("say", "").split())
+            extra = float(s["visual"].get("tease", 0)) + (float(s["visual"].get("reveal", 0)) if s["visual"].get("kind") == "vs" else 0)
+            s["_dur"] = float(s.get("dur", max(1.8, 0.7 + 0.27 * nw) + extra))
+            s["_speech"] = s["_dur"]
+        total = sum(s["_dur"] for s in scenes)
+        voice_track = np.zeros(int(total * sr))
+    else:
+        from kokoro_onnx import Kokoro
+        k = Kokoro(os.path.join(a.model_dir, "kokoro-v1.0.onnx"), os.path.join(a.model_dir, "voices-v1.0.bin"))
+        voice, speed = spec.get("voice", "af_heart"), spec.get("speed", 1.08)
+        clips = []
+        for s in scenes:
+            audio, sr = k.create(s["say"], voice=voice, speed=speed, lang="en-us")
+            s["_speech"] = len(audio) / sr
+            s["_dur"] = s["_speech"] + float(s.get("pad", 0.35))
+            pad = np.zeros(int(s["_dur"] * sr) - len(audio))
+            clips.append(np.concatenate([audio, pad]))
+        voice_track = np.concatenate(clips)
+        total = len(voice_track) / sr
+    kicker = spec.get("kicker", "")
+
+    def caption(img, s, t):
+        if text_mode:
+            if s["visual"].get("kind") not in ("hook", "cta"):
+                draw_text_line(img, s.get("say", ""), t)
+        else:
+            draw_caption(img, s["say"], t, s["_speech"])
 
     if a.preview >= 0:
         base, blobs = make_background()
         s = scenes[a.preview]
         img = draw_background(base, blobs, 1.0)
-        tt = s["_dur"] * 0.7
+        tt = s["_dur"] * 0.7 if a.preview_t < 0 else a.preview_t
         draw_scene(img, s["visual"], tt, s["_dur"])
-        draw_caption(img, s["say"], tt, s["_speech"])
+        caption(img, s, tt)
+        draw_chrome(img, sum(x["_dur"] for x in scenes[:a.preview]) + tt, total, kicker)
         img.save(a.out); print(a.out); return
 
-    music = synth_music(total + 1, sr)[:len(voice_track)]
-    mix = voice_track + music * 0.55
+    music = synth_music(total + 1, sr, spec.get("bpm", 118 if text_mode else 104))[:len(voice_track)]
+    mix = voice_track + music * (1.0 if text_mode else 0.55)
     mix = mix / max(1.0, np.abs(mix).max() / 0.95)
     wav = os.path.join(tmp, "mix.wav")
     sf.write(wav, mix, sr)
@@ -409,7 +522,8 @@ def main():
         t = T - starts[si]
         img = draw_background(base, blobs, T)
         draw_scene(img, s["visual"], t, s["_dur"])
-        draw_caption(img, s["say"], t, s["_speech"])
+        caption(img, s, t)
+        draw_chrome(img, T, total, kicker)
         ff.stdin.write(img.tobytes())
     ff.stdin.close()
     if ff.wait() != 0:
