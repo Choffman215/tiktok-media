@@ -33,6 +33,19 @@
   pillars + 3 different hook formulas; product-data videos only when a fresh report (<=14 days) exists. Re-verify every
   fact against its source before use, mark used ideas, add 3+ new ideas every Sunday.
 
+## Hook and comment rules (v3.1, from 2026-12-11 owner request, based on Dec 8-10 metrics)
+- LEAD WITH ONE BIG NUMBER: the hook's "big" line on frame 0 states one specific, sourced figure (a %, $ amount,
+  multiple or count), not a bare question or a statement without a number. The three best posts so far all did this
+  ($4.5M in 4 days: 107 views; 43% under $25: 83 views; LIVE +255%: best watch time). Posts without one got 25-28 views.
+  Keep the figure readable at thumbnail size. Do not hide the hook's number behind a tease; a guess-the-number format may
+  tease a second number, but frame 0 still shows one. Still no Black Friday / Cyber Monday framing.
+- NUMBER ON SCREEN IN THE FIRST SECOND: most viewers leave at about 2 s, so scene 1 must make sense with the sound off and
+  without reading anything else. No intro, eyebrow-only or logo frames before the number.
+- ASK ON SCREEN, NOT ONLY IN THE CAPTION: caption questions got 0 comments on every post. Put the comment question as a
+  short "statement" scene right before the CTA (one line, under ~8 words, e.g. "Beauty or electronics?"), and end the
+  caption on the same question.
+- Judge these after 3 days of posts (metrics lag ~24h) and log the result in the experiment log.
+
 ## Quality check (every video, before commit)
 1. Preview frame 0 and the busiest scene at full size; look at them.
 2. Render, then run tools/check_video.py spec video. Fix every FAIL and re-render.
@@ -43,3 +56,4 @@
 - 2026-12-10: v1 (neon, 28s, voice) avg watch 1.7-2.7s. Switched to studio v3. Compare from here.
 - 2026-12-10 metrics check: v1 posts 25-107 views, avg watch 1.5-2.7s, except the LIVE how-it-sold post (24.3s avg on 30 views; likely a few rewatchers, too small to call). Studio posts from Dec 10 have ~0-2 views so far (metrics lag ~24h). Re-check before judging v3.
 - Next: Green Monday (Dec 14) calendar video belongs on the Dec 12 or Dec 13 slot (Hubfluence confirms Dec 14, 2026).
+- 2026-12-11: owner asked to apply v3.1 hook rules (big number on frame 0, question on screen). Starts with the Dec 12 posts; compare views, avg watch and comments vs Dec 10-11 studio posts.
