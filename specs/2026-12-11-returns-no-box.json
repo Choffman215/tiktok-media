@@ -1,0 +1,13 @@
+{
+  "theme": "light",
+  "accent": "orange",
+  "eyebrow": "HOW TIKTOK SHOP WORKS",
+  "bpm": 94,
+  "scenes": [
+    {"visual": {"kind": "hook", "big": "Returning a TikTok Shop order? Skip the box.", "accent_words": ["Skip", "the", "box."], "small": "How US returns work now", "icon": "box"}},
+    {"say": "Return Bars sit inside stores like Ulta Beauty and Staples", "visual": {"kind": "number", "label": "Return Bar locations", "value": 10000, "prefix": "~", "unit": "across the US", "icon": "box"}},
+    {"visual": {"kind": "card", "icon": "box", "name": "Return Bar drop-off", "stat": "Box-free and label-free", "detail": "and instant refunds, per TikTok Shop"}},
+    {"visual": {"kind": "statement", "text": "The drop-offs are run by Happy Returns, a UPS company.", "accent_words": ["Happy", "Returns,"], "small": "The first time it has been built into an ecommerce platform"}},
+    {"visual": {"kind": "cta", "big": "Follow", "small": "for how TikTok Shop really works", "source": "Source: Tubefilter, Oct 16, 2026, quoting TikTok Shop and Marketing Dive"}}
+  ]
+}

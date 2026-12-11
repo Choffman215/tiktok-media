@@ -50,7 +50,7 @@ Layouts refer to tools/studio.py scene kinds.
 28. **"Which month sells the most?"** (T4). Lead: FastMoss: 13 of 17 categories peaked in December (2025 data). Label the year.
 
 ## Pillar 6: Shopper stats (shares)
-29. **"How much does the average TikTok Shop buyer spend a year?"** (T4 with tease). Lead: about $118 a year across 3-4 purchases (Funnelish, Jul 2026). Verify source/date.
+29. [USED 2026-12-11] **"How much does the average TikTok Shop buyer spend a year?"** (T4 with tease). Lead: about $118 a year across 3-4 purchases (Funnelish, Jul 2026). Verify source/date.
 30. **"1 in 4 US online shoppers has bought on TikTok"** (T3). Lead: about a quarter of US digital buyers (Funnelish citing eMarketer). Verify.
 31. **"TikTok Shop US sales doubled in 2025"** (T3). Lead: +108% in 2025 (Funnelish). Verify.
 
@@ -66,5 +66,12 @@ Layouts refer to tools/studio.py scene kinds.
 38. **"Under $25 find of the week"** (T7/T1). card.
 39. **"Price trick"** (T1). timeline: price change -> units change.
 
+## New ideas (added 2026-12-10)
+40. **"Brands that joined TikTok Shop in 2026"** (T3/T7). list: Sephora, Michael Kors, LG Electronics, Olive Young, Dr. G (TikTok Shop release, Dec 8 2026, general section, not BF data). Text only, no logos.
+41. **"70% of US social buyers bought on TikTok"** (T3). Lead: Bazaarvoice/eMarketer survey Apr-May 2026, via eMarketer Aug 12 2026; "more than on any other social platform". (Used as support in the Gen Z myth video; can stand alone later.)
+42. **"TikTok Shop is on track for $100B in 2026"** (T3). Lead: Tubefilter (Aug 6 2026 / Oct 16 2026) "above $100 billion" GMV. Verify the original article before use.
+43. **"Searches that doubled in a month"** (T4). Lead: gold jewelry, opal rings, friendship bracelets searches more than doubled month over month in September (TikTok data via Tubefilter Oct 16 2026). Dated, seasonal; only if still relevant.
+
 ## Used
+- 2026-12-11 (posted): #29 buyer spend $118/yr (eMarketer Apr 27 2026); returns via ~10,000 Return Bars (Tubefilter Oct 16 2026, new idea); myth "TikTok Shop is a Gen Z thing" (Edison Research 47% of 25-44 users, via eMarketer Aug 12 2026, new idea)
 - 2026-12-10: affiliate pilot catch, commission by category, Post-view Search (part 1)

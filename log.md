@@ -7,3 +7,6 @@
 - 2026-12-10 | [studio] dark/blue | How TikTok Shop works: affiliate pilot (hook: 1,000 followers to sell. But there's a catch.) | hook, number, list, timeline | 15.9s
 - 2026-12-10 | [studio] light/green | Creator commission by category (hook: Which products pay creators the most?) | hook, bars, vs, ring | 14.1s
 - 2026-12-10 | [studio] mist/purple | Platform news: Post-view Search (hook: Shop videos can now carry 20 product links.) | hook, card, number, statement | 13.0s
+- 2026-12-11 | [studio] night/teal | Shopper stats: avg buyer spends $118/yr (hook: How much does a TikTok Shop buyer spend in a year?, formula T4) | hook, number(tease), list, cta | 10.8s
+- 2026-12-11 | [studio] light/orange | How TikTok Shop works: box-free returns at ~10,000 Return Bars (hook: Returning a TikTok Shop order? Skip the box., formula T9) | hook, number, card, statement, cta | 12.7s
+- 2026-12-11 | [studio] dark/pink | Myth vs fact: most active shoppers aren't Gen Z, 47% of 25-44 (hook: TikTok Shop's most active shoppers aren't Gen Z., formula T6) | hook, statement, ring, number, cta | 12.5s

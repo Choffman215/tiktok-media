@@ -41,3 +41,5 @@
 
 ## Experiment log
 - 2026-12-10: v1 (neon, 28s, voice) avg watch 1.7-2.7s. Switched to studio v3. Compare from here.
+- 2026-12-10 metrics check: v1 posts 25-107 views, avg watch 1.5-2.7s, except the LIVE how-it-sold post (24.3s avg on 30 views; likely a few rewatchers, too small to call). Studio posts from Dec 10 have ~0-2 views so far (metrics lag ~24h). Re-check before judging v3.
+- Next: Green Monday (Dec 14) calendar video belongs on the Dec 12 or Dec 13 slot (Hubfluence confirms Dec 14, 2026).

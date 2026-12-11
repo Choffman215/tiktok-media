@@ -1,0 +1,13 @@
+{
+  "theme": "dark",
+  "accent": "pink",
+  "eyebrow": "MYTH VS FACT",
+  "bpm": 108,
+  "scenes": [
+    {"visual": {"kind": "hook", "big": "TikTok Shop's most active shoppers aren't Gen Z.", "accent_words": ["aren't"], "small": "The numbers, by age", "icon": "users"}},
+    {"visual": {"kind": "statement", "text": "Myth: TikTok Shop is a Gen Z thing.", "accent_words": ["Myth:"], "small": "The survey data says otherwise"}},
+    {"say": "Edison Research calls them the platform's most active shoppers", "visual": {"kind": "ring", "pct": 47, "title": "TikTok users aged 25-44", "label": "bought a product they first heard about on TikTok"}},
+    {"say": "More than on any other social platform", "visual": {"kind": "number", "label": "US social buyers", "value": 70, "suffix": "%", "unit": "bought on TikTok in the past 12 months", "icon": "bag"}},
+    {"visual": {"kind": "cta", "big": "Follow", "small": "for TikTok Shop facts with sources", "source": "Sources: Edison Research; Bazaarvoice/eMarketer survey (Apr-May 2026). Via eMarketer, Aug 12, 2026"}}
+  ]
+}

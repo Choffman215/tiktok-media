@@ -1,0 +1,15 @@
+{
+  "theme": "night",
+  "accent": "teal",
+  "eyebrow": "TIKTOK SHOP SHOPPERS",
+  "bpm": 100,
+  "scenes": [
+    {"visual": {"kind": "hook", "big": "How much does a TikTok Shop buyer spend in a year?", "accent_words": ["year?"], "small": "Take a guess first", "icon": "dollar"}},
+    {"say": "The average customer, per eMarketer", "visual": {"kind": "number", "label": "Average spend per year", "value": 118, "prefix": "$", "unit": "per customer", "icon": "dollar", "tease": 1.4, "tease_hint": "Lock in your guess."}},
+    {"visual": {"kind": "list", "title": "Behind that number", "items": [
+      {"icon": "bag", "text": "3 to 4 purchases a year, on average"},
+      {"icon": "users", "text": "About 1 in 4 US digital buyers are forecast to buy there in 2026"}
+    ]}},
+    {"visual": {"kind": "cta", "big": "Follow", "small": "for TikTok Shop numbers that matter", "source": "Source: eMarketer, Apr 27, 2026 (24.9% is eMarketer's 2026 forecast)"}}
+  ]
+}
