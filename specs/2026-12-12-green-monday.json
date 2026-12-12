@@ -1,0 +1,16 @@
+{
+  "theme": "mist",
+  "accent": "green",
+  "eyebrow": "HOLIDAY SHOPPING CALENDAR",
+  "bpm": 98,
+  "scenes": [
+    {"visual": {"kind": "hook", "big": "Green Monday is Dec 14. Ever heard of it?", "accent_words": ["Dec", "14."], "small": "What it is, in 10 seconds", "icon": "gift"}},
+    {"say": "That's comScore's definition", "visual": {"kind": "number", "label": "The last Monday with at least", "value": 10, "unit": "days left before Christmas", "icon": "clock"}},
+    {"visual": {"kind": "list", "title": "Where the name came from", "items": [
+      {"icon": "search", "text": "Shopping.com, an eBay site, spotted it in 2007"},
+      {"icon": "chart", "text": "One of eBay's top 5 sales days, eBay said in 2018"}
+    ]}},
+    {"visual": {"kind": "statement", "text": "Shopping Monday, or still waiting?", "accent_words": ["Monday,"], "small": "Tell us in the comments"}},
+    {"visual": {"kind": "cta", "big": "Follow", "small": "for the dates that move TikTok Shop", "source": "Sources: Parcel Monitor, Nov 18, 2026; Digital Citizen, Dec 4, 2026"}}
+  ]
+}

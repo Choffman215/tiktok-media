@@ -1,0 +1,17 @@
+{
+  "theme": "light",
+  "accent": "purple",
+  "eyebrow": "HOW TIKTOK SHOP WORKS",
+  "bpm": 94,
+  "scenes": [
+    {"visual": {"kind": "hook", "big": "Sample request ignored? Blame the 120-day rule.", "accent_words": ["120-day"], "small": "TikTok Shop free samples, US", "icon": "box"}},
+    {"visual": {"kind": "list", "title": "Free sample rules", "items": [
+      {"icon": "check", "text": "A TikTok Shop sale in the last 120 days"},
+      {"icon": "clock", "text": "Post within 14 days of getting it"},
+      {"icon": "video", "text": "Video public 3+ days, or a 10-minute LIVE"}
+    ]}},
+    {"say": "No recent sales? This one skips approval", "visual": {"kind": "card", "icon": "dollar", "name": "Refundable sample", "price": "Full refund", "stat": "once your content hits the seller's goal", "detail": "Sellers usually ask for 1 to 3 orders"}},
+    {"visual": {"kind": "statement", "text": "Ever had a sample request ignored?", "accent_words": ["ignored?"], "small": "Tell us what happened"}},
+    {"visual": {"kind": "cta", "big": "Follow", "small": "for how TikTok Shop really works", "source": "Source: TikTok Shop Seller University, Guide to Samples, Sep 24, 2026"}}
+  ]
+}

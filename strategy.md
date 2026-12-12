@@ -57,3 +57,4 @@
 - 2026-12-10 metrics check: v1 posts 25-107 views, avg watch 1.5-2.7s, except the LIVE how-it-sold post (24.3s avg on 30 views; likely a few rewatchers, too small to call). Studio posts from Dec 10 have ~0-2 views so far (metrics lag ~24h). Re-check before judging v3.
 - Next: Green Monday (Dec 14) calendar video belongs on the Dec 12 or Dec 13 slot (Hubfluence confirms Dec 14, 2026).
 - 2026-12-11: owner asked to apply v3.1 hook rules (big number on frame 0, question on screen). Starts with the Dec 12 posts; compare views, avg watch and comments vs Dec 10-11 studio posts.
+- 2026-12-11 metrics (as of Dec 11 16:46 UTC): first studio posts Dec 10: affiliate catch 69 views/1.9s avg, commission by category 59 views/2.5s, Post-view Search 10 views/2.5s. Avg watch still ~2-2.5s, same as v1; Dec 11-12 v3.1 posts (number on frame 0, question scene) are the test. No winner yet.

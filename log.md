@@ -10,3 +10,6 @@
 - 2026-12-11 | [studio] night/teal | Shopper stats: avg buyer spends $118/yr (hook: How much does a TikTok Shop buyer spend in a year?, formula T4) | hook, number(tease), list, cta | 10.8s
 - 2026-12-11 | [studio] light/orange | How TikTok Shop works: box-free returns at ~10,000 Return Bars (hook: Returning a TikTok Shop order? Skip the box., formula T9) | hook, number, card, statement, cta | 12.7s
 - 2026-12-11 | [studio] dark/pink | Myth vs fact: most active shoppers aren't Gen Z, 47% of 25-44 (hook: TikTok Shop's most active shoppers aren't Gen Z., formula T6) | hook, statement, ring, number, cta | 12.5s
+- 2026-12-12 | [studio] mist/green | Calendar: Green Monday Dec 14, comScore 10-day definition (hook: Green Monday is Dec 14. Ever heard of it?, formula T4) | hook, number, list, statement(question), cta | 12.0s
+- 2026-12-12 | [studio] light/purple | How TikTok Shop works: free samples need a sale in the last 120 days + refundable samples (hook: Sample request ignored? Blame the 120-day rule., formula T5) | hook, list, card, statement(question), cta | 13.2s
+- 2026-12-12 | [studio] night/orange | Creator money: 87% of 155,827 tracked creators sold under $5K in 30 days (hook: 87% of creators sold under $5,000 in 30 days., formula T3) | hook, ring, bars, statement(question), cta | 12.7s

@@ -1,0 +1,17 @@
+{
+  "theme": "night",
+  "accent": "orange",
+  "eyebrow": "TIKTOK SHOP CREATORS",
+  "bpm": 104,
+  "scenes": [
+    {"visual": {"kind": "hook", "big": "87% of creators sold under $5,000 in 30 days.", "accent_words": ["87%"], "small": "155,827 US TikTok Shop creators tracked", "icon": "users"}},
+    {"say": "That's sales they drove, not what they earned", "visual": {"kind": "ring", "pct": 87, "title": "30-day sales per creator", "label": "sold under $5,000"}},
+    {"say": "Only 45 creators passed $1M", "visual": {"kind": "bars", "title": "Creators by 30-day sales", "rows": [
+      {"label": "Under $5K", "value": 87.1, "text": "87.1%"},
+      {"label": "$25K+", "value": 6.1, "text": "6.1%"},
+      {"label": "$150K+", "value": 1.2, "text": "1.2%"}
+    ], "highlight": 2}},
+    {"visual": {"kind": "statement", "text": "Did you expect higher?", "accent_words": ["higher?"], "small": "Sales, not commission"}},
+    {"visual": {"kind": "cta", "big": "Follow", "small": "for TikTok Shop numbers that matter", "source": "Source: Cubelink creator database, 30 days to Dec 1, 2026 (not official TikTok data)"}}
+  ]
+}

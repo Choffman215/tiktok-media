@@ -87,6 +87,13 @@ on-screen question as a statement scene before the CTA, caption ending on the sa
 51. **Dec 18 or 19 | Calendar: Super Saturday** (T3). Frame 0: "159 million". On screen: "Store or phone?" Caption: "A record 159 million Americans planned to shop on Super Saturday last year, and 26% only online. Store or phone this Saturday? #tiktokshop #supersaturday #holidayshopping #christmasshopping". Lead: NRF press release Dec 15 2025 (158.9M, 26% online only, 2025). If NRF publishes the 2026 figure first (expected mid-December), use that instead and drop "last year". Super Saturday 2026 = Dec 19 (Parcel Monitor). (Covers #19.)
 52. **Dec 20 | How it works: TikTok Shop gift cards** (T3). Frame 0: "$10 to $500". On screen: "Would you give one?" Caption: "TikTok Shop gift cards run $10 to $500 and arrive by email. Would you give one as a last-minute gift? #tiktokshop #giftcards #lastminutegifts #christmasgifts". Lead: TechCrunch Dec 22 2025 (launch: $10-$500, emailed, recipient needs a TikTok account, US only). Launch article is a year old: confirm the feature and range are current before use, else skip.
 
+## New ideas (added 2026-12-11)
+53. **Myth: big following = big sales** (T6). Lead: Cubelink creator database (Dec 1 2026, 30-day snapshot): about 86% of tracked creators with 100K+ followers sold under $5K in 30 days. Not official TikTok data; say "one agency's database".
+54. **Which category's creators sell most?** (T4 guess). Lead: Cubelink Dec 1 2026: share of creators at $5K+ in 30 days runs from 27.4% (Toys & Hobbies) to 5% (Kitchenware). Refresh with the Jan 1 2027 update if out.
+55. **Refundable samples now pay commission** (T3 "Sept 1"). Lead: TikTok Shop Seller University sample guide (Sep 24 2026): commission applies to Refundable Sample orders placed through your affiliate link from Sep 1 2026; refund after 1-3 orders, 120 days to hit the goal.
+56. **Median price of what creators sell: $22.90** (T3). Lead: Cubelink Dec 1 2026, median average selling price $22.9 across 140,286 creators; 66.6% of creators' items under $30.
+
 ## Used
+- 2026-12-12 (scheduled): #18/#44 Green Monday Dec 14 (Parcel Monitor Nov 18 2026; Digital Citizen Dec 4 2026) - Dec 14 slot needs another calendar idea; #5 free samples 120-day rule (TikTok Shop Seller University, Sep 24 2026); new idea: 87% of creators sold under $5K in 30 days (Cubelink, Dec 1 2026)
 - 2026-12-11 (posted): #29 buyer spend $118/yr (eMarketer Apr 27 2026); returns via ~10,000 Return Bars (Tubefilter Oct 16 2026, new idea); myth "TikTok Shop is a Gen Z thing" (Edison Research 47% of 25-44 users, via eMarketer Aug 12 2026, new idea)
 - 2026-12-10: affiliate pilot catch, commission by category, Post-view Search (part 1)
