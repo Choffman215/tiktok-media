@@ -1,0 +1,75 @@
+{
+  "theme": "mist",
+  "accent": "pink",
+  "eyebrow": "TIKTOK SHOP CREATORS",
+  "bpm": 108,
+  "scenes": [
+    {
+      "visual": {
+        "kind": "hook",
+        "big": "Why do creators wait 15+ days to get paid?",
+        "accent_words": [
+          "15+",
+          "days"
+        ],
+        "small": "TikTok Shop commission, step by step",
+        "icon": "clock"
+      }
+    },
+    {
+      "say": "Commission sits as pending first",
+      "visual": {
+        "kind": "list",
+        "title": "From sale to payout",
+        "items": [
+          {
+            "icon": "box",
+            "text": "The order gets delivered"
+          },
+          {
+            "icon": "clock",
+            "text": "Settles about 15 days later"
+          },
+          {
+            "icon": "bag",
+            "text": "Up to 31 days with returns or disputes"
+          },
+          {
+            "icon": "dollar",
+            "text": "Refunded orders lose the commission"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Verify your identity before you withdraw",
+      "visual": {
+        "kind": "number",
+        "label": "Smallest withdrawal",
+        "value": 2,
+        "prefix": "$",
+        "unit": "to bank or PayPal",
+        "icon": "dollar"
+      }
+    },
+    {
+      "visual": {
+        "kind": "statement",
+        "text": "Would you wait 15 days?",
+        "accent_words": [
+          "15",
+          "days?"
+        ],
+        "small": "Pending first, then settled"
+      }
+    },
+    {
+      "visual": {
+        "kind": "cta",
+        "big": "Follow",
+        "small": "for TikTok Shop money, explained",
+        "source": "Source: Hubfluence payout guide citing TikTok Withdraw Rules (Oct 21, 2026)"
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "theme": "light",
+  "accent": "blue",
+  "eyebrow": "TIKTOK SHOP VIDEO TIPS",
+  "bpm": 100,
+  "scenes": [
+    {"visual": {"kind": "hook", "big": "Viewers watch just 31% of a brand's TikTok.", "accent_words": ["31%"], "small": "Average share of each video watched, Q2 2026", "icon": "video"}},
+    {"say": "Most of the video gets skipped", "visual": {"kind": "ring", "pct": 31, "title": "Average TikTok retention, brands", "label": "of the video gets watched"}},
+    {"say": "Hook first, save the pitch for the end", "visual": {"kind": "number", "label": "Leading with the brand pitch", "value": 44, "suffix": "%", "unit": "lower view rate on paid ads", "icon": "chart"}},
+    {"visual": {"kind": "statement", "text": "Pitch first or hook first?", "accent_words": ["hook", "first?"], "small": "What makes you keep watching?"}},
+    {"visual": {"kind": "cta", "big": "Follow", "small": "for what works on TikTok Shop", "source": "Source: Dash Social Q2 2026 via eMarketer (Oct 21, 2026); Billion Dollar Boy"}}
+  ]
+}

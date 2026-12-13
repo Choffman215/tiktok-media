@@ -93,7 +93,14 @@ on-screen question as a statement scene before the CTA, caption ending on the sa
 55. **Refundable samples now pay commission** (T3 "Sept 1"). Lead: TikTok Shop Seller University sample guide (Sep 24 2026): commission applies to Refundable Sample orders placed through your affiliate link from Sep 1 2026; refund after 1-3 orders, 120 days to hit the goal.
 56. **Median price of what creators sell: $22.90** (T3). Lead: Cubelink Dec 1 2026, median average selling price $22.9 across 140,286 creators; 66.6% of creators' items under $30.
 
+## New ideas (added 2026-12-12)
+57. **Retention by category** (T3). Lead: Dash Social Q3 2026 via eMarketer Nov 13 2026: travel 34.6%, food & beverage 32.3% (from 23%), home 29.8% (from 21%) average share of a brand TikTok watched. Pillar 7.
+58. **Withdrawal rules** (T9). Lead: Hubfluence Oct 21 2026 citing TikTok Withdraw Rules: $2 minimum, bank 3-5 business days ($0.05), PayPal 1 business day (0.9%), identity verification first. Pillar 1. (TT Calculator says $10: conflicting, use TikTok's page if reachable.)
+59. **Post-Christmas returns spike** (T3, post Dec 26-28). Lead: RapidTok Sep 28 2026 says returns jump 25-35% Dec 26-31 vs earlier in the season. Verify an original source first.
+Note: FastMoss Q4 framework (#28 lead, 13 of 17 categories peaked in Dec 2025) has internal errors elsewhere on the page (medicube "next two combined", FAQ math): skip it per the accuracy rule unless a clean source repeats the figure.
+
 ## Used
+- 2026-12-13 (scheduled): #32 video craft retention (Dash Social Q2 2026 via eMarketer Oct 21 2026: 31% watched; Billion Dollar Boy 44%); #15 myth no Christmas sale (RapidTok Sep 28 2026); #13 when creators get paid (Hubfluence Oct 21 2026)
 - 2026-12-12 (scheduled): #18/#44 Green Monday Dec 14 (Parcel Monitor Nov 18 2026; Digital Citizen Dec 4 2026) - Dec 14 slot needs another calendar idea; #5 free samples 120-day rule (TikTok Shop Seller University, Sep 24 2026); new idea: 87% of creators sold under $5K in 30 days (Cubelink, Dec 1 2026)
 - 2026-12-11 (posted): #29 buyer spend $118/yr (eMarketer Apr 27 2026); returns via ~10,000 Return Bars (Tubefilter Oct 16 2026, new idea); myth "TikTok Shop is a Gen Z thing" (Edison Research 47% of 25-44 users, via eMarketer Aug 12 2026, new idea)
 - 2026-12-10: affiliate pilot catch, commission by category, Post-view Search (part 1)

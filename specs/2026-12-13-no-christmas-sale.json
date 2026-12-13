@@ -1,0 +1,75 @@
+{
+  "theme": "dark",
+  "accent": "green",
+  "eyebrow": "MYTH VS FACT",
+  "bpm": 96,
+  "scenes": [
+    {
+      "visual": {
+        "kind": "hook",
+        "big": "0 official Christmas sales on TikTok Shop.",
+        "accent_words": [
+          "0"
+        ],
+        "small": "So why does December feel like one?",
+        "icon": "gift"
+      }
+    },
+    {
+      "say": "December is a gifting window, not a sale",
+      "visual": {
+        "kind": "timeline",
+        "title": "December on TikTok Shop",
+        "before": {
+          "label": "Christmas sale",
+          "value": "0",
+          "sub": "named events"
+        },
+        "after": {
+          "label": "Gifting window",
+          "value": "31",
+          "sub": "days, Dec 1-31"
+        }
+      }
+    },
+    {
+      "say": "TikTok Shop runs no campaign on these",
+      "visual": {
+        "kind": "list",
+        "title": "Retail days, not TikTok sales",
+        "items": [
+          {
+            "icon": "bag",
+            "text": "Green Monday, Dec 14"
+          },
+          {
+            "icon": "clock",
+            "text": "Super Saturday, Dec 19"
+          },
+          {
+            "icon": "gift",
+            "text": "Post-Christmas, from Dec 26"
+          }
+        ]
+      }
+    },
+    {
+      "visual": {
+        "kind": "statement",
+        "text": "Do you wait for a sale?",
+        "accent_words": [
+          "wait"
+        ],
+        "small": "Or buy the moment you see it?"
+      }
+    },
+    {
+      "visual": {
+        "kind": "cta",
+        "big": "Follow",
+        "small": "for how TikTok Shop really works",
+        "source": "Source: RapidTok US TikTok Shop sales calendar (Sep 28, 2026)"
+      }
+    }
+  ]
+}
