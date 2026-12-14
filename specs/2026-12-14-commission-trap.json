@@ -1,0 +1,76 @@
+{
+  "theme": "night",
+  "accent": "purple",
+  "eyebrow": "CREATOR MONEY MATH",
+  "bpm": 106,
+  "scenes": [
+    {
+      "visual": {
+        "kind": "hook",
+        "big": "A 25% commission can pay less than 5%.",
+        "accent_words": [
+          "25%",
+          "5%."
+        ],
+        "small": "Example math, per sale",
+        "icon": "dollar"
+      }
+    },
+    {
+      "say": "Example only, not an earnings promise",
+      "visual": {
+        "kind": "timeline",
+        "title": "Two products, one sale each",
+        "before": {
+          "label": "25% of a $12 item",
+          "value": "$3",
+          "sub": "per sale"
+        },
+        "after": {
+          "label": "5% of a $200 item",
+          "value": "$10",
+          "sub": "per sale"
+        }
+      }
+    },
+    {
+      "say": "Rates usually run 5% to 30%; the 2025 average was 13.1%",
+      "visual": {
+        "kind": "list",
+        "title": "Check before you promote",
+        "items": [
+          {
+            "icon": "dollar",
+            "text": "Dollars per sale, not just the %"
+          },
+          {
+            "icon": "bag",
+            "text": "Who buys at that price"
+          },
+          {
+            "icon": "box",
+            "text": "Refunded orders pay nothing"
+          }
+        ]
+      }
+    },
+    {
+      "visual": {
+        "kind": "statement",
+        "text": "Which would you promote?",
+        "accent_words": [
+          "promote?"
+        ],
+        "small": "$3 or $10 per sale"
+      }
+    },
+    {
+      "visual": {
+        "kind": "cta",
+        "big": "Follow",
+        "small": "for TikTok Shop money, explained",
+        "source": "Example math. Rate range: Momentum Works via eMarketer (Aug 27, 2026)"
+      }
+    }
+  ]
+}

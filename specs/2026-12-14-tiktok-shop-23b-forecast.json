@@ -1,0 +1,70 @@
+{
+  "theme": "dark",
+  "accent": "orange",
+  "eyebrow": "TIKTOK SHOP US",
+  "bpm": 100,
+  "scenes": [
+    {
+      "visual": {
+        "kind": "hook",
+        "big": "$23.4B: TikTok Shop's US sales forecast for 2026.",
+        "accent_words": [
+          "$23.4B:"
+        ],
+        "small": "eMarketer expects 48% growth on 2025",
+        "icon": "chart"
+      }
+    },
+    {
+      "say": "eMarketer's own comparison",
+      "visual": {
+        "kind": "vs",
+        "title": "Bigger online than Target?",
+        "reveal": 1.6,
+        "winner": 0,
+        "note": "eMarketer: TikTok Shop surpasses Target's online sales",
+        "sides": [
+          {
+            "icon": "video",
+            "name": "TikTok Shop",
+            "price": "2026 forecast",
+            "result": "$23.41B"
+          },
+          {
+            "icon": "bag",
+            "name": "Target",
+            "price": "online sales",
+            "result": "$21.94B"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Forecast 22.8%, up from 18.2% in 2025",
+      "visual": {
+        "kind": "ring",
+        "pct": 22.8,
+        "title": "Share of US social commerce, 2026",
+        "label": "goes to TikTok Shop"
+      }
+    },
+    {
+      "visual": {
+        "kind": "statement",
+        "text": "Bigger than you guessed?",
+        "accent_words": [
+          "guessed?"
+        ],
+        "small": "It's a forecast, not a final count"
+      }
+    },
+    {
+      "visual": {
+        "kind": "cta",
+        "big": "Follow",
+        "small": "for the numbers behind TikTok Shop",
+        "source": "Source: eMarketer TikTok Shop FAQ & forecast (Aug 27 & Sep 23, 2026)"
+      }
+    }
+  ]
+}

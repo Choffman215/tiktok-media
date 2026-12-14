@@ -99,7 +99,15 @@ on-screen question as a statement scene before the CTA, caption ending on the sa
 59. **Post-Christmas returns spike** (T3, post Dec 26-28). Lead: RapidTok Sep 28 2026 says returns jump 25-35% Dec 26-31 vs earlier in the season. Verify an original source first.
 Note: FastMoss Q4 framework (#28 lead, 13 of 17 categories peaked in Dec 2025) has internal errors elsewhere on the page (medicube "next two combined", FAQ math): skip it per the accuracy rule unless a clean source repeats the figure.
 
+## New ideas (added 2026-12-13, Sunday)
+60. **"35% of US adults used TikTok Shop this year"** (T3). Lead: CivicScience, March 2026, up from 23% a year earlier, cited in eMarketer's TikTok Shop FAQ (Aug 27 2026). Pillar 6.
+61. **"What a seller keeps from a $30 sale"** (T9, example math). Lead: eMarketer FAQ (Aug 27 2026): TikTok's 6% take rate, plus affiliate commission (5%-30%, avg 13.1% in 2025 per Momentum Works). Label as example; no profit claims. Pillar 2.
+62. **"LIVE hit 14% of TikTok Shop sales"** (T3). Lead: eMarketer FAQ (Aug 27 2026): livestreaming 14% of sales in 2025, up from 10%. Pillar 1/how it sold.
+63. **"TikTok Shop vs Target, online"** follow-up: 22.8% of US social commerce in 2026 vs 18.2% in 2025 (eMarketer). Only as a part 2 if the Dec 14 forecast video does well.
+Notes: USPS Dec 8 2026 release says the week of Dec 14 is its busiest week of the year (used Dec 14). The FastMoss toy-dip lead (#46) could not be found on FastMoss's blog this run: skip unless a clean source turns up.
+
 ## Used
+- 2026-12-14 (scheduled): #45 USPS send-by dates (USPS Dec 8 2026); #48 $23.4B forecast (eMarketer Aug 27 & Sep 23 2026); #49/#11 commission trap (example math; Momentum Works via eMarketer Aug 27 2026)
 - 2026-12-13 (scheduled): #32 video craft retention (Dash Social Q2 2026 via eMarketer Oct 21 2026: 31% watched; Billion Dollar Boy 44%); #15 myth no Christmas sale (RapidTok Sep 28 2026); #13 when creators get paid (Hubfluence Oct 21 2026)
 - 2026-12-12 (scheduled): #18/#44 Green Monday Dec 14 (Parcel Monitor Nov 18 2026; Digital Citizen Dec 4 2026) - Dec 14 slot needs another calendar idea; #5 free samples 120-day rule (TikTok Shop Seller University, Sep 24 2026); new idea: 87% of creators sold under $5K in 30 days (Cubelink, Dec 1 2026)
 - 2026-12-11 (posted): #29 buyer spend $118/yr (eMarketer Apr 27 2026); returns via ~10,000 Return Bars (Tubefilter Oct 16 2026, new idea); myth "TikTok Shop is a Gen Z thing" (Edison Research 47% of 25-44 users, via eMarketer Aug 12 2026, new idea)

@@ -1,0 +1,73 @@
+{
+  "theme": "light",
+  "accent": "red",
+  "eyebrow": "HOLIDAY SHIPPING",
+  "bpm": 112,
+  "scenes": [
+    {
+      "visual": {
+        "kind": "hook",
+        "big": "Dec 17: USPS Ground's send-by date for Christmas.",
+        "accent_words": [
+          "Dec",
+          "17:"
+        ],
+        "small": "Still ordering gifts on TikTok Shop?",
+        "icon": "box"
+      }
+    },
+    {
+      "say": "The seller still has to ship it first",
+      "visual": {
+        "kind": "list",
+        "title": "USPS send-by dates, Lower 48",
+        "items": [
+          {
+            "icon": "box",
+            "text": "Ground Advantage: Dec 17"
+          },
+          {
+            "icon": "box",
+            "text": "First-Class Mail: Dec 17"
+          },
+          {
+            "icon": "clock",
+            "text": "Priority Mail: Dec 18"
+          },
+          {
+            "icon": "clock",
+            "text": "Priority Mail Express: Dec 19"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Post Office traffic has climbed since Dec 1",
+      "visual": {
+        "kind": "card",
+        "icon": "gift",
+        "name": "Week of Dec 14",
+        "stat": "Busiest week of the year",
+        "detail": "USPS expects"
+      }
+    },
+    {
+      "visual": {
+        "kind": "statement",
+        "text": "Done shopping yet?",
+        "accent_words": [
+          "yet?"
+        ],
+        "small": "Or still adding to cart"
+      }
+    },
+    {
+      "visual": {
+        "kind": "cta",
+        "big": "Follow",
+        "small": "for TikTok Shop dates that matter",
+        "source": "Source: USPS send-by dates for delivery before Dec 25, Lower 48 (Dec 8, 2026)"
+      }
+    }
+  ]
+}

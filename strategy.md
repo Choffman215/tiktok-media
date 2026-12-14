@@ -59,3 +59,20 @@
 - 2026-12-11: owner asked to apply v3.1 hook rules (big number on frame 0, question on screen). Starts with the Dec 12 posts; compare views, avg watch and comments vs Dec 10-11 studio posts.
 - 2026-12-11 metrics (as of Dec 11 16:46 UTC): first studio posts Dec 10: affiliate catch 69 views/1.9s avg, commission by category 59 views/2.5s, Post-view Search 10 views/2.5s. Avg watch still ~2-2.5s, same as v1; Dec 11-12 v3.1 posts (number on frame 0, question scene) are the test. No winner yet.
 - 2026-12-12 metrics (as of Dec 12 15:48 UTC): Dec 11 v3.1-style posts: box-free returns 32 views/3.97s avg (best studio watch time so far), buyer spend 16/3.03s, not-Gen-Z 12/2.82s. Avg watch up from ~2-2.5s (Dec 10) to ~3-4s, but views fell to 12-32. 0 comments on every post, including on-screen questions. Dec 12 posts not reported yet. Keep v3.1; watch whether views recover.
+- 2026-12-13 metrics (as of Dec 13 14:48 UTC): Dec 12 v3.1 posts: free samples 120-day rule 88 views/3.57s avg, 87% of creators under $5K 80 views/1.86s, Green Monday 12 views/4.27s. A specific number on frame 0 (120 days, 87%) brought views back to 80-88, up from 12-48 on Dec 11. Green Monday's frame 0 was a date, not a stat, and got only 12. Avg watch is still about 2-4s, and there are 0 comments across all 17 posts. Keep v3.1. Dec 13 posts have no metrics yet.
+- 2026-12-14 experiment: a "vs" reveal against a household-name retailer (TikTok Shop's 2026 forecast vs Target online, eMarketer's own comparison) to test whether a familiar rival lifts watch time. Also testing a date hook (USPS Dec 17) for a second time.
+
+## Weekly plan: Dec 15-21 (tt-content-planner, built 2026-12-13)
+Times stay 12:17 PM / 4:47 PM / 8:23 PM ET. Each day uses 3 pillars and 3 formulas. Every frame 0 shows one sourced number, and each video has an on-screen question before the CTA.
+Goal for the week: average watch time of 4s+ on at least 5 posts (best so far is 4.27s), plus the first comment.
+Mix: 7 save formulas (T3/T7/T9), 6 comment formulas (T4/T6), 2+ share formulas (T5), and every post is built for completion (13-15s).
+| Day | 12:17 | 4:47 | 8:23 |
+|---|---|---|---|
+| Mon 15 | How it works #7 early unlock, "176" points (T3) | Myth #14 "10,000 followers to sell" (T6) | Shopper stats #60 "35% of US adults" (T4 guess, tease) |
+| Tue 16 | Platform news #47 IP policy (T6; confirm on Seller University) | How it sold #62 LIVE 14% of sales (T3) | Video craft #33 hook shapes (T7) |
+| Wed 17 | Money math #61 what a seller keeps (T9, example) | Interactive #25 guess the commission (T4) | Calendar: USPS Ground cutoff is today (T5; only if not repetitive, else #58 withdrawals T9) |
+| Thu 18 | Calendar #51 Super Saturday Dec 19, NRF figure (T3) | How it works #3 open vs target collab (T6) | How it works #2 yellow basket (T4) |
+| Fri 19 | How it works #52 gift cards $10-$500 (T3, confirm current) | Myth #17 buying followers (T6) | Video craft #57 retention by category (T7) |
+| Sat 20 | Product data #21 last-minute gifts under $25 (T7, only with fresh data, else #56 median price $22.90 T3) | How it works #9 seller bind (T6) | Shopper stats #31/#41 70% of social buyers (T4) |
+| Sun 21 | Calendar #22 post-Christmas season (T3) | Creator money #10 sales for $200 (T9, example) | Interactive #27 true or false (T4) |
+Re-verify every fact in the run it is used; swap in a bank idea if a fact can't be verified.
