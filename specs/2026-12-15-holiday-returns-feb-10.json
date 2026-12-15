@@ -1,0 +1,69 @@
+{
+  "theme": "mist",
+  "accent": "blue",
+  "eyebrow": "MYTH VS FACT",
+  "bpm": 104,
+  "scenes": [
+    {
+      "visual": {
+        "kind": "hook",
+        "big": "Only 30 days to return a gift? TikTok Shop says Feb 10.",
+        "accent_words": [
+          "Feb",
+          "10."
+        ],
+        "small": "For eligible holiday orders",
+        "icon": "gift"
+      }
+    },
+    {
+      "say": "The usual default is 30 days from delivery",
+      "visual": {
+        "kind": "card",
+        "icon": "gift",
+        "name": "Eligible holiday orders",
+        "stat": "Return by Feb 10, 2027",
+        "detail": "Sold Nov 11 to Dec 31, 2026"
+      }
+    },
+    {
+      "say": "So check the item before you wrap it",
+      "visual": {
+        "kind": "list",
+        "title": "Before you count on it",
+        "items": [
+          {
+            "icon": "check",
+            "text": "The extension is automatic"
+          },
+          {
+            "icon": "cards",
+            "text": "Auction orders don't get it"
+          },
+          {
+            "icon": "search",
+            "text": "Some categories keep normal rules"
+          }
+        ]
+      }
+    },
+    {
+      "visual": {
+        "kind": "statement",
+        "text": "Keep it or return it?",
+        "accent_words": [
+          "return"
+        ],
+        "small": "That gift you never asked for"
+      }
+    },
+    {
+      "visual": {
+        "kind": "cta",
+        "big": "Follow",
+        "small": "for TikTok Shop rules in plain English",
+        "source": "Source: TikTok Shop Academy US, Policy Pulse (updated Dec 11, 2026)"
+      }
+    }
+  ]
+}

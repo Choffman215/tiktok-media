@@ -106,7 +106,13 @@ Note: FastMoss Q4 framework (#28 lead, 13 of 17 categories peaked in Dec 2025) h
 63. **"TikTok Shop vs Target, online"** follow-up: 22.8% of US social commerce in 2026 vs 18.2% in 2025 (eMarketer). Only as a part 2 if the Dec 14 forecast video does well.
 Notes: USPS Dec 8 2026 release says the week of Dec 14 is its busiest week of the year (used Dec 14). The FastMoss toy-dip lead (#46) could not be found on FastMoss's blog this run: skip unless a clean source turns up.
 
+## New ideas (added 2026-12-14)
+64. **"Bought a gift on LIVE auction? Returns differ"** (T5). Lead: TikTok Shop Academy US Policy Pulse (updated Dec 11 2026): auction orders don't get the Feb 10 holiday return extension. Confirm auction return rules first. Pillar 1.
+65. **"Last day for the long return window: Dec 31"** (T3, post Dec 29-30). Same source: eligible items sold until Dec 31 2026, 23:59 PT can be returned until Feb 10 2027. Short follow-up only if the Dec 15 video does well. Pillar 4.
+Warnings: (a) the "sellers pay return shipping from Dec 7, max 3 returns a month" story (Niceggie Dec 14 2026 says US) is a MALAYSIA rule per BigSeller and Hypergrowth; do not use it. (b) #46 toy dip: the FastMoss toys post (Nov 11 2026) exists, but other figures on the page don't reconcile, so skip it. (c) Deviantly's Christmas tracker has revenue rows that don't equal units x price; skip it. (d) Treat Niceggie as a lead only, never a sole source (affects #47).
+
 ## Used
+- 2026-12-15 (scheduled): new idea, holiday return window to Feb 10 2027 (TikTok Shop Academy US Policy Pulse, updated Dec 11 2026); #7 early unlock 176 CHR (Virlo Oct 26 2026; AFFStudio Nov 25 2026); #60 35% of US adults (CivicScience Mar 18 2026 via eMarketer Aug 27 2026)
 - 2026-12-14 (scheduled): #45 USPS send-by dates (USPS Dec 8 2026); #48 $23.4B forecast (eMarketer Aug 27 & Sep 23 2026); #49/#11 commission trap (example math; Momentum Works via eMarketer Aug 27 2026)
 - 2026-12-13 (scheduled): #32 video craft retention (Dash Social Q2 2026 via eMarketer Oct 21 2026: 31% watched; Billion Dollar Boy 44%); #15 myth no Christmas sale (RapidTok Sep 28 2026); #13 when creators get paid (Hubfluence Oct 21 2026)
 - 2026-12-12 (scheduled): #18/#44 Green Monday Dec 14 (Parcel Monitor Nov 18 2026; Digital Citizen Dec 4 2026) - Dec 14 slot needs another calendar idea; #5 free samples 120-day rule (TikTok Shop Seller University, Sep 24 2026); new idea: 87% of creators sold under $5K in 30 days (Cubelink, Dec 1 2026)

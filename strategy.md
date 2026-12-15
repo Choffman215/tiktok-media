@@ -61,6 +61,8 @@
 - 2026-12-12 metrics (as of Dec 12 15:48 UTC): Dec 11 v3.1-style posts: box-free returns 32 views/3.97s avg (best studio watch time so far), buyer spend 16/3.03s, not-Gen-Z 12/2.82s. Avg watch up from ~2-2.5s (Dec 10) to ~3-4s, but views fell to 12-32. 0 comments on every post, including on-screen questions. Dec 12 posts not reported yet. Keep v3.1; watch whether views recover.
 - 2026-12-13 metrics (as of Dec 13 14:48 UTC): Dec 12 v3.1 posts: free samples 120-day rule 88 views/3.57s avg, 87% of creators under $5K 80 views/1.86s, Green Monday 12 views/4.27s. A specific number on frame 0 (120 days, 87%) brought views back to 80-88, up from 12-48 on Dec 11. Green Monday's frame 0 was a date, not a stat, and got only 12. Avg watch is still about 2-4s, and there are 0 comments across all 17 posts. Keep v3.1. Dec 13 posts have no metrics yet.
 - 2026-12-14 experiment: a "vs" reveal against a household-name retailer (TikTok Shop's 2026 forecast vs Target online, eMarketer's own comparison) to test whether a familiar rival lifts watch time. Also testing a date hook (USPS Dec 17) for a second time.
+- 2026-12-14 metrics (as of Dec 14 13:50 UTC): the two best Dec 12 posts kept growing: free samples 120-day rule 123 views/4.14s avg (most-viewed post so far), 87% of creators under $5K 84 views/2.32s. Green Monday has the best v3 watch time, 5.6s, on only 26 views. Dec 13 posts (first day): commission timing 57/1.94s, no Christmas sale 22/1.84s, brand video 31% 15/1.4s. Takeaway: creator rules and creator money win views; generic brand/video-craft stats lose. Keep one creator-rule post a day, cut video craft to once a week. Still 0 comments. Dec 14 posts have no metrics yet.
+- 2026-12-15 experiment: a shopper-utility date (holiday returns until Feb 10) as a myth-vs-fact hook, against the creator-rule format that is winning.
 
 ## Weekly plan: Dec 15-21 (tt-content-planner, built 2026-12-13)
 Times stay 12:17 PM / 4:47 PM / 8:23 PM ET. Each day uses 3 pillars and 3 formulas. Every frame 0 shows one sourced number, and each video has an on-screen question before the CTA.
@@ -68,11 +70,11 @@ Goal for the week: average watch time of 4s+ on at least 5 posts (best so far is
 Mix: 7 save formulas (T3/T7/T9), 6 comment formulas (T4/T6), 2+ share formulas (T5), and every post is built for completion (13-15s).
 | Day | 12:17 | 4:47 | 8:23 |
 |---|---|---|---|
-| Mon 15 | How it works #7 early unlock, "176" points (T3) | Myth #14 "10,000 followers to sell" (T6) | Shopper stats #60 "35% of US adults" (T4 guess, tease) |
-| Tue 16 | Platform news #47 IP policy (T6; confirm on Seller University) | How it sold #62 LIVE 14% of sales (T3) | Video craft #33 hook shapes (T7) |
-| Wed 17 | Money math #61 what a seller keeps (T9, example) | Interactive #25 guess the commission (T4) | Calendar: USPS Ground cutoff is today (T5; only if not repetitive, else #58 withdrawals T9) |
-| Thu 18 | Calendar #51 Super Saturday Dec 19, NRF figure (T3) | How it works #3 open vs target collab (T6) | How it works #2 yellow basket (T4) |
-| Fri 19 | How it works #52 gift cards $10-$500 (T3, confirm current) | Myth #17 buying followers (T6) | Video craft #57 retention by category (T7) |
-| Sat 20 | Product data #21 last-minute gifts under $25 (T7, only with fresh data, else #56 median price $22.90 T3) | How it works #9 seller bind (T6) | Shopper stats #31/#41 70% of social buyers (T4) |
-| Sun 21 | Calendar #22 post-Christmas season (T3) | Creator money #10 sales for $200 (T9, example) | Interactive #27 true or false (T4) |
+| Tue 15 | DONE: Myth, holiday returns run to Feb 10 (T6; replaced #14, too close to the Dec 10 pilot video) | DONE: How it works #7 early unlock, "176" points (T3) | Shopper stats #60 "35% of US adults" (T4 guess, tease), DONE |
+| Wed 16 | Platform news #47 IP policy (T6; confirm on Seller University) | How it sold #62 LIVE 14% of sales (T3) | Video craft #33 hook shapes (T7) |
+| Thu 17 | Money math #61 what a seller keeps (T9, example) | Interactive #25 guess the commission (T4) | Calendar: USPS Ground cutoff is today (T5; only if not repetitive, else #58 withdrawals T9) |
+| Fri 18 | Calendar #51 Super Saturday Dec 19, NRF figure (T3) | How it works #3 open vs target collab (T6) | How it works #2 yellow basket (T4) |
+| Sat 19 | How it works #52 gift cards $10-$500 (T3, confirm current) | Myth #17 buying followers (T6) | Video craft #57 retention by category (T7) |
+| Sun 20 | Product data #21 last-minute gifts under $25 (T7, only with fresh data, else #56 median price $22.90 T3) | How it works #9 seller bind (T6) | Shopper stats #31/#41 70% of social buyers (T4) |
+| Mon 21 | Calendar #22 post-Christmas season (T3) | Creator money #10 sales for $200 (T9, example) | Interactive #27 true or false (T4) |
 Re-verify every fact in the run it is used; swap in a bank idea if a fact can't be verified.

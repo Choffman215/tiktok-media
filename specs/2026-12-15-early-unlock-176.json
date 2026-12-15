@@ -1,0 +1,74 @@
+{
+  "theme": "dark",
+  "accent": "teal",
+  "eyebrow": "TIKTOK SHOP CREATORS",
+  "bpm": 98,
+  "scenes": [
+    {
+      "visual": {
+        "kind": "hook",
+        "big": "176 points can loosen TikTok Shop's new creator limits.",
+        "accent_words": [
+          "176",
+          "points"
+        ],
+        "small": "Before you reach 5,000 followers",
+        "icon": "chart"
+      }
+    },
+    {
+      "say": "TikTok decides, so it isn't guaranteed",
+      "visual": {
+        "kind": "list",
+        "title": "What early unlock takes",
+        "items": [
+          {
+            "icon": "chart",
+            "text": "Creator Health Rating of 176+"
+          },
+          {
+            "icon": "clock",
+            "text": "30 days in the pilot"
+          },
+          {
+            "icon": "check",
+            "text": "Pass the pilot quiz"
+          },
+          {
+            "icon": "video",
+            "text": "6 shop videos, 1 LIVE or 10 orders"
+          }
+        ]
+      }
+    },
+    {
+      "say": "That cap stays until 5,000 followers",
+      "visual": {
+        "kind": "number",
+        "label": "What it doesn't change",
+        "value": 3,
+        "unit": "shoppable videos a day, max",
+        "icon": "video"
+      }
+    },
+    {
+      "visual": {
+        "kind": "statement",
+        "text": "6 videos or 1 LIVE?",
+        "accent_words": [
+          "1",
+          "LIVE?"
+        ],
+        "small": "Either one can meet the activity target"
+      }
+    },
+    {
+      "visual": {
+        "kind": "cta",
+        "big": "Follow",
+        "small": "for TikTok Shop rules creators miss",
+        "source": "Source: Virlo (Oct 26, 2026); AFFStudio (Nov 25, 2026)"
+      }
+    }
+  ]
+}

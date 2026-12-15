@@ -1,0 +1,70 @@
+{
+  "theme": "light",
+  "accent": "pink",
+  "eyebrow": "GUESS THE NUMBER",
+  "bpm": 110,
+  "scenes": [
+    {
+      "visual": {
+        "kind": "hook",
+        "big": "23% used TikTok Shop in 2025. What about 2026?",
+        "accent_words": [
+          "23%"
+        ],
+        "small": "US adults, CivicScience survey",
+        "icon": "users"
+      }
+    },
+    {
+      "say": "A new high, as of March",
+      "visual": {
+        "kind": "number",
+        "label": "Used TikTok Shop, 2026",
+        "value": 35,
+        "suffix": "%",
+        "unit": "of US adults",
+        "icon": "bag",
+        "tease": 1.6,
+        "tease_hint": "Lock in your guess."
+      }
+    },
+    {
+      "say": "That's about 1 in 3 adults",
+      "visual": {
+        "kind": "bars",
+        "title": "US adults who used TikTok Shop",
+        "rows": [
+          {
+            "label": "2026 (to March)",
+            "value": 35,
+            "text": "35%"
+          },
+          {
+            "label": "2025",
+            "value": 23,
+            "text": "23%"
+          }
+        ],
+        "highlight": 0
+      }
+    },
+    {
+      "visual": {
+        "kind": "statement",
+        "text": "Are you in the 35%?",
+        "accent_words": [
+          "35%?"
+        ],
+        "small": "Or still just scrolling past"
+      }
+    },
+    {
+      "visual": {
+        "kind": "cta",
+        "big": "Follow",
+        "small": "for TikTok Shop numbers worth guessing",
+        "source": "Source: CivicScience (Mar 18, 2026), via eMarketer (Aug 27, 2026)"
+      }
+    }
+  ]
+}
